@@ -29,43 +29,94 @@ void ASemanticWorldScene::Tick(float DeltaTime)
 	Super::Tick(DeltaTime);
 
 }
+namespace {
+    bool LoadYamlFile(const FString& Path, YAML::Node& OutDocument) {
+        FString Text;
+        if (!FFileHelper::LoadFileToString(Text, *Path)) {
+            UE_LOG(LogTemp, Error, TEXT("Could not read YAML: %s"), *Path);
+            return false;
+        }
 
-void ASemanticWorldScene::OpenWorld()
-{
-	const FString WorldPath = FPaths::Combine(FPaths::ProjectDir(), TEXT("Data/ECWM/worlds/example.yaml"));
-	FString WorldText;
+        try {
+            OutDocument = YAML::Load(TCHAR_TO_UTF8(*Text));
+            return true;
+        }
+        catch (const YAML::Exception& Error) {
+            UE_LOG(LogTemp, Error, TEXT("Invalid YAML in %s: %s"),
+                *Path, UTF8_TO_TCHAR(Error.what()));
+            return false;
+        }
+    }
 
-	const bool bLoaded = FFileHelper::LoadFileToString(WorldText, *WorldPath);
-	if (!bLoaded) {
-		UE_LOG(LogTemp, Error, TEXT("couldn't be read: %s"), *WorldPath);
-		return;
-	}
-	
-	try {
-		const YAML::Node World = YAML::Load(TCHAR_TO_UTF8(*WorldText));
-		const YAML::Node Entities = World["entities"];
+    void LoadModelGeometry(const FString& DataDirectory, const FString& ModelType) {
+        const FString ModelPath = FPaths::Combine(
+            DataDirectory, TEXT("models"), ModelType, TEXT("simple_geometry.yaml"));
 
-		if (!Entities.IsSequence()) {
-			UE_LOG(LogTemp, Error, TEXT("Expected a list in 'entities'"));
-			return;
-		}
+        YAML::Node Model;
+        if (!LoadYamlFile(ModelPath, Model)) {
+            return;
+        }
 
-		for (const YAML::Node& Entity : Entities) {
-			if (Entity["name"].as<std::string>("") == "sim_table") {
-				const std::string ModelType = Entity["type"].as<std::string>();
-				const double PositionX = Entity["pose"]["x"].as<double>();
+        const YAML::Node Primitives = Model["primitives"];
+        if (!Primitives.IsSequence()) {
+            UE_LOG(LogTemp, Error, TEXT("Expected a list in 'primitives': %s"), *ModelPath);
+            return;
+        }
 
-				UE_LOG(LogTemp, Display, TEXT("Found sim_table: type=%s, x=%.2f m"),
-					UTF8_TO_TCHAR(ModelType.c_str()), PositionX);
-				return;
-			}
-		}
+        int32 BoxCount = 0;
+        for (const YAML::Node& Primitive : Primitives) {
+            if (Primitive["box"].IsMap()) {
+                ++BoxCount;
+            }
+        }
 
-		UE_LOG(LogTemp, Warning, TEXT("sim_table was not found"));
-	
-	}
-	catch (const YAML::Exception& Error) {
-		UE_LOG(LogTemp, Error, TEXT("YAML error: %s"), UTF8_TO_TCHAR(Error.what()));
-	}
+        UE_LOG(LogTemp, Display, TEXT("Model geometry loaded: %d boxes"), BoxCount);
+    }
 
+    void LoadExampleWorld(const FString& DataDirectory) {
+        const FString WorldPath = FPaths::Combine(
+            DataDirectory, TEXT("worlds"), TEXT("example.yaml"));
+
+        YAML::Node World;
+        if (!LoadYamlFile(WorldPath, World)) {
+            return;
+        }
+
+        const YAML::Node Entities = World["entities"];
+        if (!Entities.IsSequence()) {
+            UE_LOG(LogTemp, Error, TEXT("Expected a list in 'entities': %s"), *WorldPath);
+            return;
+        }
+
+        for (const YAML::Node& Entity : Entities) {
+            if (Entity["name"].as<std::string>("") != "sim_table") {
+                continue;
+            }
+
+            const std::string TypeText = Entity["type"].as<std::string>();
+            const FString ModelType = UTF8_TO_TCHAR(TypeText.c_str());
+            const double PositionX = Entity["pose"]["x"].as<double>();
+
+            UE_LOG(LogTemp, Display, TEXT("Found sim_table: type=%s, x=%.2f m"),
+                *ModelType, PositionX);
+
+            LoadModelGeometry(DataDirectory, ModelType);
+            return;
+        }
+
+        UE_LOG(LogTemp, Warning, TEXT("sim_table was not found."));
+    }
+}
+
+void ASemanticWorldScene::OpenWorld() {
+    const FString DataDirectory = FPaths::Combine(
+        FPaths::ProjectDir(), TEXT("Data/ECWM"));
+
+    try {
+        LoadExampleWorld(DataDirectory);
+    }
+    catch (const YAML::Exception& Error) {
+        UE_LOG(LogTemp, Error, TEXT("Could not read YAML fields: %s"),
+            UTF8_TO_TCHAR(Error.what()));
+    }
 }
