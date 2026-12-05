@@ -1,0 +1,249 @@
+entities:
+#####################################################################
+# Rooms                                                             #
+#####################################################################
+  - name: arena
+    type: misc/room
+    pose: {x: 1.3958179677448372, y: 1.8833123939378871, zw: 0}
+    parameter:
+      room:
+        - {x: -1.6448225975036621, y: 3.4111418724060059, z: 0}
+        - {x: -1.0223574638366699, y: 1.4192533493041992, z: 0}
+        - {x: -0.95233029127120972, y: 1.2013905048370361, z: 0}
+        - {x: -1.4191789627075195, y: 1.0846782922744751, z: 0}
+        - {x: -1.2324395179748535, y: 0.47777485847473145, z: 0}
+        - {x: -0.049755871295928955, y: -1.0783877372741699, z: 0}
+        - {x: 4.0040483474731445, y: 0.13541901111602783, z: 0}
+        - {x: 4.3308424949645996, y: 1.4737188816070557, z: 0}
+        - {x: 3.1092545986175537, y: 4.9673042297363281, z: 0}
+  - name: kitchen
+    type: misc/room
+    pose: {x: 1.0618118123000539, y: 3.201062895356793, zw: 0}
+    parameter:
+      room:
+        - {x: -1.5806556940078735, y: 3.3787806034088135, z: 0}
+        - {x: -0.9775773286819458, y: 1.4709292650222778, z: 0}
+        - {x: 3.7370538711547852, y: 3.0487942695617676, z: 0}
+        - {x: 3.0808744430541992, y: 4.9187164306640625, z: 0}
+  - name: living_room
+    type: misc/room
+    pose: {x: 1.6699946965761376, y: 0.83225609426123281, zw: 0}
+    parameter:
+      room:
+        - {x: -0.048304319381713867, y: -1.032414436340332, z: 0}
+        - {x: 3.976010799407959, y: 0.15857028961181641, z: 0}
+        - {x: 4.3022041320800781, y: 1.4785153865814209, z: 0}
+        - {x: 3.8584294319152832, y: 2.802253246307373, z: 0}
+        - {x: -0.92068171501159668, y: 1.2509385347366333, z: 0}
+        - {x: -0.88654541969299316, y: 1.1599079370498657, z: 0}
+        - {x: -1.3492844104766846, y: 1.0347405672073364, z: 0}
+        - {x: -1.2051525115966797, y: 0.50372827053070068, z: 0}
+#####################################################################
+# Viewpoints                                                        #
+#####################################################################
+  - name: trashbin_vp
+    type: misc/annotation
+    pose: {x: -0.062455296516418457, y: 0.44630801677703857, zw: -2.0790214538574219}
+  - name: seats
+    type: misc/annotation
+    pose: {x: 1.3481647968292236, y: 1.7231235504150391, zw: -1.2490457296371462}
+  - name: entry
+    type: misc/annotation
+    pose: {x: -0.43526202440261841, y: 0.77906757593154907, zw: -3.1357617378234863}
+  - name: start
+    type: misc/annotation
+    pose: {x: 3.4563803672790527, y: 2.7605314254760742, zw: -2.2797081470489502}
+  - name: host
+    type: misc/annotation
+    pose: {x: 1.9808164834976196, y: 3.3254163265228271, zw: 2.5751237869262695}
+  - name: start_kitchen
+    type: misc/annotation
+    pose: {x: 1.1092785596847534, y: 3.1978075504302979, zw: -2.8126919269561768}
+#####################################################################
+# Models                                                            #
+#####################################################################
+  - name: upper_left_drawer
+    type: clf/cupro_kitchen/parts/drawer_60x20
+    pose: {x: 0, y: 0, zw: 0}
+    parameter:
+      link:
+        parent: kitchen_counter
+        joint: 1
+        max: 0.0
+        min: -0.435
+  - name: dishwasher_drawer
+    type: clf/cupro_kitchen/parts/dishwasher_drawer
+    pose: {x: 0, y: 0, zw: 0}
+    frame_id: kitchen_counter
+    parameter:
+      link:
+        joint: 1
+        max: 0.0
+        min: -0.5
+  - name: kitchen_counter
+    type: clf/cupro_kitchen/parts/stl_base
+    position: {x: 0.95630776882171631, y: 4.6881208419799805, z: 0.17207470536231995}
+    orientation: {w: -0.98735497068978129, x: -4.4136675501825784e-09, y: 7.7304951738633149e-08, z: -0.15852495656575769}
+    parameter:
+      category_storage:
+        category: cleaning_supplies
+        storage: counter_top
+  - name: couch_table
+    type: clf/couch_table
+    position: {x: 1.7703093290328979, y: 0.48666989803314209, z: 1.4156103134155273e-07}
+    orientation: {w: -0.15155868222682936, x: -3.4551483430294519e-08, y: 3.4099500090935486e-08, z: 0.98844826159069377}
+    parameter:
+      category_storage:
+        category: fruits
+        storage: on_top
+  - name: dining_table
+    type: clf/office_table_1m20
+    position: {x: -1.4411273002624512, y: 2.2768924236297607, z: 7.4505805969238281e-09}
+    orientation: {w: 0.16336820921361675, x: 2.363635488379785e-11, y: -1.0061244221623869e-08, z: -0.98656516673676253}
+    parameter:
+      category_storage:
+        category: dishes
+        storage: on_top
+      markers:
+        - id: 10
+          size: 0.14
+          position:
+            pose: {x: 0.0, y: 0.52, z: 0.7502}
+            orientation: {w: 0., x: 0, y: 0, z: 1}
+  - name: side_table
+    type: clf/side_table
+    position: {x: 2.8066301345825195, y: 4.4324121475219727, z: 1.862645149230957e-08}
+    orientation: {w: 0.98550710904861116, x: -3.159364256547769e-08, y: -1.5436537043745178e-08, z: 0.16963412986379717}
+    parameter:
+      category_storage:
+        category: food
+        storage: on_top
+  - name: trashbin
+    type: clf/trashbin
+    pose: {x: -0.40739074349403381, y: 0.045812815427780151, zw: -0.39550657726798499}
+  - name: seat_2
+    type: misc/seating
+    position: {x: 1.9746162891387939, y: -0.12247133255004883, z: 4.2840838432312012e-07}
+    orientation: {w: 0.98803253011323977, x: -2.326294026116709e-08, y: -5.2752203155852702e-08, z: 0.15424564641514707}
+  - name: seat_1
+    type: misc/seating
+    position: {x: 0.86958467960357666, y: -0.13227993249893188, z: 1.4901161193847656e-08}
+    orientation: {w: 0.90293854196530621, x: -1.565784652657497e-08, y: -3.6370291555077847e-08, z: -0.42976969347961896}
+#####################################################################
+# Walls                                                             #
+#####################################################################
+  - name: rear_wall9
+    type: clf/bierbank
+    position: {x: 4.1427087783813477, y: 0.22087186574935913, z: 7.0407986640930176e-07}
+    orientation: {w: 0.99228405602492575, x: -6.9064043129569308e-10, y: -5.9118011610738152e-08, z: -0.12398529009006956}
+  - name: rear_wall8
+    type: clf/bierbank
+    position: {x: 3.0401620864868164, y: 4.9797730445861816, z: 1.6205012798309326e-07}
+    orientation: {w: 0.80987782902190164, x: -7.0357276964990234e-10, y: -4.8507012708500639e-08, z: -0.58659858681961496}
+  - name: rear_wall7
+    type: clf/bierbank
+    position: {x: 1.0641133785247803, y: -0.79654955863952637, z: 2.5704503059387207e-07}
+    orientation: {w: 0.60381198115945223, x: -4.6233367499612367e-08, y: 1.8545590676058312e-09, z: 0.79712677248245489}
+  - name: rear_wall6
+    type: clf/bierbank
+    position: {x: -0.59670472145080566, y: -0.59380900859832764, z: 4.0978193283081055e-08}
+    orientation: {w: 0.32772919470973777, x: -4.1743608487425763e-10, y: -1.9377592825400899e-08, z: -0.94477170519385612}
+  - name: rear_wall5
+    type: clf/bierbank
+    position: {x: 2.8757321834564209, y: -0.20535731315612793, z: 3.4272670745849609e-07}
+    orientation: {w: 0.59840547769606411, x: 2.1691979712146023e-11, y: -3.6259688422082819e-08, z: 0.80119341251869014}
+  - name: rear_wall4
+    type: clf/bierbank
+    pose: {x: 1.0658218860626221, y: 1.9954173564910889, zw: -1.2500212694310737}
+  - name: rear_wall3
+    type: clf/bierbank
+    position: {x: 0.11264181137084961, y: 1.6925959587097168, z: 0}
+    orientation: {w: 0.81316630054921357, x: -1.2492183650150987e-09, y: -4.8589518781506861e-08, z: -0.58203141465998531}
+  - name: rear_wall2
+    type: clf/bierbank
+    position: {x: -0.94658029079437256, y: 3.6141843795776367, z: 1.0803341865539551e-07}
+    orientation: {w: 0.81313877550530733, x: -1.0260338040378515e-09, y: -4.8499497305498075e-08, z: -0.58206986846058872}
+  - name: rear_wall1
+    type: clf/bierbank
+    position: {x: 3.5173771381378174, y: 3.8331203460693359, z: 0}
+    orientation: {w: -0.17512816135714562, x: -3.310231012227143e-08, y: 3.4933826388496232e-08, z: 0.98454564500568653}
+  - name: rear_wall0
+    type: clf/bierbank
+    position: {x: 4.0728750228881836, y: 2.5476994514465332, z: 2.7194619178771973e-07}
+    orientation: {w: 0.98503623853071254, x: -2.995323664461705e-10, y: -5.9161123074902123e-08, z: 0.17234734921449069}
+#####################################################################
+# Additional Models                                                 #
+#####################################################################
+additional_models:
+  - type: "object/unknown"
+  - type: "clf/bierbank"
+  - type: "clf/cupro_kitchen/parts/dishwasher_drawer"
+  - type: "clf/cupro_kitchen/parts/drawer_60x20"
+  - type: "clf/cupro_kitchen/parts/stl_base"
+  - type: "clf/office_table_1m40"
+  - type: "clf/rear_wall"
+  - type: "clf/red_billy_door"
+  - type: "clf/red_billy_door_left"
+  - type: "clf/side_table"
+  - type: "clf/trashbin"
+  - type: "misc/annotation"
+  - type: "misc/room"
+  - type: "misc/seating"
+  - type: "object/clf/apple_juice"
+  - type: "object/clf/block_soap"
+  - type: "object/clf/coke"
+  - type: "object/clf/cornflakes"
+  - type: "object/clf/dish_soap"
+  - type: "object/clf/fanta"
+  - type: "object/clf/hagelslag"
+  - type: "object/clf/milk"
+  - type: "object/clf/pringles"
+  - type: "object/clf/soap"
+  - type: "object/clf/spezi"
+  - type: "object/clf/washcloth"
+  - type: "object/ycb/apple"
+  - type: "object/ycb/banana"
+  - type: "object/ycb/bleach_cleanser"
+  - type: "object/ycb/bowl"
+  - type: "object/ycb/fork"
+  - type: "object/ycb/knife"
+  - type: "object/ycb/lemon"
+  - type: "object/ycb/mug"
+  - type: "object/ycb/mustard_bottle"
+  - type: "object/ycb/orange"
+  - type: "object/ycb/peach"
+  - type: "object/ycb/pear"
+  - type: "object/ycb/plate"
+  - type: "object/ycb/plum"
+  - type: "object/ycb/sponge"
+  - type: "object/ycb/spoon"
+  - type: "object/ycb/strawberry"
+  - type: "object/cologne26/lemon"
+  - type: "object/cologne26/chips"
+  - type: "object/cologne26/gum"
+  - type: "object/cologne26/mixed_nuts"
+  - type: "object/cologne26/pringles"
+  - type: "object/cologne26/cookies"
+  - type: "object/cologne26/instant_noodles"
+  - type: "object/cologne26/potato"
+  - type: "object/cologne26/cornflakes"
+  - type: "object/cologne26/bread"
+  - type: "object/cologne26/tomato_soup"
+  - type: "object/cologne26/toothpaste"
+  - type: "object/cologne26/soap"
+  - type: "object/cologne26/hand_creme"
+  - type: "object/cologne26/sponge"
+  - type: "object/cologne26/cloth"
+  - type: "object/cologne26/avocado"
+  - type: "object/cologne26/orange"
+  - type: "object/cologne26/apple"
+  - type: "object/cologne26/orange_juice"
+  - type: "object/cologne26/coke"
+  - type: "object/cologne26/ice_tea"
+  - type: "object/cologne26/milk"
+  - type: "object/cologne26/red_bull"
+  - type: "object/cologne26/water"
+  - type: "object/cologne26/coffee_creamer"
+  - type: "object/cologne26/plant"
+  - type: "object/cologne26/no_plant"
+  - type: "object/cologne26/basket"

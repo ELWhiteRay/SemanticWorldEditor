@@ -1,0 +1,154 @@
+entities:
+  - name: door
+    type: clf/entrance_door
+    position: {x: 0.62616866827011108, y: -2.7959520816802979, z: 2.384185791015625e-07}
+    orientation: {w: 0.99999681293119713, x: -2.7520529083796259e-08, y: -1.8448271726205955e-08, z: -0.0025247034374939097}
+
+  - name: dishwasher_rack
+    type: clf/cupro_kitchen/parts/dishwasher_drawer
+    position: {x: -0.245, y: -.49, z: 0.5}
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+    frame_id: kitchen_counter
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        joint: 1
+        max: 0.0
+        min: -0.5
+
+  - name: chair_1
+    type: misc/seating
+    pose: {x: 1.0734412670135498, y: 4.109642505645752, zw: -1.552236443740205}
+  - name: chair_3
+    type: misc/seating
+    position: {x: 2.6955723762512207, y: 4.1120023727416992, z: 0}
+    orientation: {w: 0.99933770246926534, x: -2.1858873631456531e-08, y: -5.1232794725996743e-08, z: 0.036388960186393315}
+  - name: chair_2
+    type: misc/seating
+    position: {x: 1.0656057596206665, y: 3.5070092678070068, z: 2.0489096641540527e-07}
+    orientation: {w: 0.71363814973749606, x: 4.1276839376620631e-08, y: 3.4508307767731882e-09, z: -0.70051451893536187}
+  - name: chair_4
+    type: misc/seating
+    position: {x: 2.6927905082702637, y: 3.4948687553405762, z: 4.8428773880004883e-08}
+    orientation: {w: 0.99972203650001101, x: -4.8200748754180231e-08, y: 3.235296742928155e-08, z: 0.02357646572893074}
+  - name: chair_5
+    type: misc/seating
+    position: {x: -1.7024620771408081, y: 1.4597423076629639, z: 8.9406967163085938e-08}
+    orientation: {w: 0.68413922800525906, x: -4.2064327451539461e-08, y: 5.0991564758040679e-08, z: 0.72935143566346927}
+  - name: small_living_room_table
+    type: clf/office_table_1m40
+    pose: {x: -1.8416987657546997, y: 0.81667590141296387, zw: 1.5707963267948968}
+    parameter:
+      category_storage:
+        category: drinks
+        storage: on_top
+  - name: big_living_room_table
+    type: clf/office_table_1m60
+    pose: {x: -5.3399999999999999, y: 0.89000000000000001, zw: 1.5707963267948968}
+  - name: kitchen_counter_top
+    type: clf/cupro_kitchen/parts/stl_base
+    position: {x: 2.904118547439575, y: 0.8102191686630249, z: 0.17207476496696472}
+    orientation: {w: 0, x: 0, y: 0, z: 1}
+    parameter:
+      category_storage:
+        category: cleaning_supplies
+        storage: counter_top
+  - name: coffee_machine
+    type: clf/coffee_machine
+    pose: {x: 4.3024673461914062, y: 1.7822827100753784, zw: -1.5707963267948968}
+  - name: coffee_table
+    type: competitions/go2025_prep/couch_table
+    pose: {x: -1.9930274009704589, y: 4.0271749496459961, zw: 1.5707963267948968}
+    parameter:
+      category_storage:
+        category: fruits
+        storage: on_top
+  - name: kitchen_table
+    type: clf/ikea_table
+    pose: {x: 1.9104218482971191, y: 3.8482387065887451, zw: -3.1415926535897931}
+    parameter:
+      category_storage:
+        category: dishes
+        storage: on_top
+      markers:
+        - id: 10
+          size: 0.14
+          position:
+            pose: {x: 0.0, y: 0.52, z: 0.7502}
+            orientation: {w: 0., x: 0, y: 0, z: 1}
+  - name: kitchen_side_table
+    type: clf/side_table
+    pose: {x: 4.3617076873779297, y: 3.271226167678833, zw: 0}
+    parameter:
+      category_storage:
+        category: food
+        storage: on_top
+  - name: book_shelf
+    type: clf/red_billy
+    pose: {x: -2.9698467254638672, y: 4.3315999999999999, zw: -3.1415926535897931}
+    parameter:
+      category_storage:
+        category: snacks
+        storage: shelf_3
+  - name: book_shelf_door_left
+    type: clf/red_billy_door_left
+    frame_id: shelf
+    # -> default to open door
+    position: {x: 0.4, y: 0.14, z: 1.54}
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        type: REVOLUTE # rotate
+        joint: 2 # Z Axis
+        max: 1.57 # pose.zw + maxworlds/clf_comfy.yaml
+        min: 0 # 0 == pose.zw
+  - name: book_shelf_door_right
+    type: clf/red_billy_door
+    frame_id: shelf
+    # -> default to open door
+    position: {x: -0.4, y: 0.14, z: 1.54}
+    orientation: {x: 0, y: 1.0, z: 0.0 , w: 0.0}
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        type: REVOLUTE # rotate
+        joint: 2 # Z Axis
+        max: 1.57 # pose.zw + maxworlds/clf_comfy.yaml
+        min: 0 # 0 == pose.zw
+  - name: cupboard
+    type: clf/cabinet
+    pose: {x: -4.1893191337585449, y: 4.2640829086303711, zw: -1.5707963267948968}
+  - name: rear_wall
+    type: clf/rear_wall
+    pose: {x: 4.6664104461669922, y: 2.6804826259613037, zw: -3.1415926535897931}
+  - name: wastebin
+    type: clf/trashbin
+    pose: {x: 1.1519978046417236, y: 1.0653022527694702, zw: -0.3955065906047821}
+  - name: seatings
+    type: misc/annotation
+    pose: {x: -5.3884162902832031, y: 2.2296562194824219, zw: 2.1236376762390137}
+
+additional_models:
+- type: "object/ycb/apple"
+- type: "object/clf/apple_juice"
+- type: "object/ycb/banana"
+- type: "object/ycb/bowl"
+- type: "object/clf/coke"
+- type: "object/clf/cornflakes"
+- type: "object/ycb/mug"
+- type: "object/clf/fanta"
+- type: "object/ycb/fork"
+- type: "object/clf/hagelslag"
+- type: "object/ycb/knife"
+- type: "object/clf/milk"
+- type: "object/ycb/mustard_bottle"
+- type: "object/ycb/orange"
+- type: "object/ycb/peach"
+- type: "object/ycb/pear"
+- type: "object/ycb/plate"
+- type: "object/ycb/plum"
+- type: "object/clf/pringles"
+- type: "object/clf/spezi"
+- type: "object/ycb/spoon"
+- type: "object/ycb/strawberry"
+- type: "object/unknown"
+- type: "object/clf/foodStorageBox"
+- type: "object/ycb/sponge"
+- type: "object/eindhoven/washcloth"

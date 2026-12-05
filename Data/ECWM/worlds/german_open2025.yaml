@@ -1,0 +1,489 @@
+entities:
+#####################################################################
+# Rooms                                                             #
+#####################################################################
+  - name: arena
+    type: misc/room
+    pose: {x: -2.8483524863904117, y: -0.30709014215229796, zw: 0}
+    parameter:
+      room:
+        - {x: -7.6706085205078125, y: 4.7523860931396484, z: 0}
+        - {x: -7.8043508529663086, y: -5.2114086151123047, z: 0}
+        - {x: 2.003410816192627, y: -5.2782793045043945, z: 0}
+        - {x: 2.1371536254882812, y: 4.5071916580200195, z: 0}
+  - name: office
+    type: misc/room
+    pose: {x: -0.3280295392635133, y: 2.5654427359559717, zw: 0}
+    parameter:
+      room:
+        - {x: -2.72214674949646, y: 4.5963535308837891, z: 0}
+        - {x: -2.7667276859283447, y: 0.69553893804550171, z: 0}
+        - {x: 2.0479917526245117, y: 0.53950613737106323, z: 0}
+        - {x: 2.1371536254882812, y: 4.41802978515625, z: 0}
+  - name: kitchen
+    type: misc/room
+    pose: {x: -5.2611277868077613, y: 2.6707074904915609, zw: 0}
+    parameter:
+      room:
+        - {x: -7.6260275840759277, y: 4.6855144500732422, z: 0}
+        - {x: -7.7597694396972656, y: 0.74011993408203125, z: 0}
+        - {x: -2.8781793117523193, y: 0.65095794200897217, z: 0}
+        - {x: -2.7890181541442871, y: 4.6186437606811523, z: 0}
+  - name: living_room
+    type: misc/room
+    pose: {x: -4.8620294944783762, y: -2.2951498060383448, zw: 0}
+    parameter:
+      room:
+        - {x: -7.7151899337768555, y: 0.67324846982955933, z: 0}
+        - {x: -7.7820606231689453, y: -5.2114086151123047, z: 0}
+        - {x: -1.941983699798584, y: -5.2114086151123047, z: 0}
+        - {x: -1.9865646362304688, y: 0.60637760162353516, z: 0}
+  - name: bedroom
+    type: misc/room
+    pose: {x: 0.11074270378742258, y: -3.2703458407890857, zw: 0}
+    parameter:
+      room:
+        - {x: -1.8528223037719727, y: -1.3774651288986206, z: 0}
+        - {x: -1.875112771987915, y: -5.189117431640625, z: 0}
+        - {x: 2.0479917526245117, y: -5.2114086151123047, z: 0}
+        - {x: 2.0925726890563965, y: -1.3105943202972412, z: 0}
+  - name: hallway
+    type: misc/room
+    pose: {x: 0.03719359136319652, y: -0.36146353883648619, zw: 0}
+    parameter:
+      room:
+        - {x: -1.9642741680145264, y: 0.60637760162353516, z: 0}
+        - {x: -1.9196937084197998, y: -1.3105943202972412, z: 0}
+        - {x: 2.0479917526245117, y: -1.288304328918457, z: 0}
+        - {x: 2.0479917526245117, y: 0.53950613737106323, z: 0}
+  - name: seating_area
+    type: misc/room
+    pose: {x: -4.865421420806217, y: -3.333076694895432, zw: 0}
+    parameter:
+      room:
+        - {x: -1.8902473449707031, y: -1.3699055910110474, z: 0}
+        - {x: -7.8111662864685059, y: -1.3379206657409668, z: 0}
+        - {x: -7.8673686981201172, y: -5.3021793365478516, z: 0}
+        - {x: -1.8793344497680664, y: -5.3075332641601562, z: 0}
+#####################################################################
+# Viewpoints                                                        #
+##################################################################### 
+# Bedroom
+  - name: bedroom_center
+    type: misc/annotation
+    pose: {x: 0.14974699914455414, y: -3.3846657276153564, zw: -0.04042314738035202}
+  - name: bedroom_overview
+    type: misc/annotation
+    pose: {x: -0.9940040111541748, y: -1.7360265254974365, zw: -0.85938584804534912}
+# Hallway
+  - name: hallway_center
+    type: misc/annotation
+    pose: {x: -0.043285548686981201, y: -0.44326537847518921, zw: -0.02202129177749157}
+  - name: hallway_overview
+    type: misc/annotation
+    pose: {x: -2.1937272548675537, y: -0.38135311007499695, zw: 0.0016767008928582077}
+  - name: exit
+    type: misc/annotation
+    pose: {x: 1.8191566467285156, y: 0.038885422050952911, zw: -0.026899488642811775}
+# Kitchen
+  - name: kitchen_table_view
+    type: misc/annotation
+    pose: {x: -5.7403154373168945, y: 2.9966354370117188, zw: -2.3363981246948242}
+  - name: kitchen_center
+    type: misc/annotation
+    pose: {x: -5.2080111503601074, y: 2.6738910675048828, zw: -0.028321122750639915}
+  - name: kitchen_overview
+    type: misc/annotation
+    pose: {x: -6.4598841667175293, y: 1.487818717956543, zw: 0.43377840518951416}
+  - name: dishwasher_viewpoint
+    type: misc/annotation
+    pose: {x: -4.4905314445495605, y: 3.0256974697113037, zw: 1.6121919155120845}
+  - name: inspection
+    type: misc/annotation
+    pose: {x: -4.4171333312988281, y: 2.7485237121582031, zw: 3.11659836769104}
+  - name: opening_dishwasher
+    type: misc/annotation
+    pose: {x: -5.116668701171875, y: 3.4999895095825195, zw: 0.67232930660247803}
+# Living Room
+  - name: living_room_center
+    type: misc/annotation
+    pose: {x: -4.9151186943054199, y: -2.4069108963012695, zw: 0.0050000348128378409}
+  - name: living_room_overview
+    type: misc/annotation
+    pose: {x: -2.6267786026000977, y: -0.19210252165794373, zw: -2.2901277542114258}
+  - name: seats
+    type: misc/annotation
+    pose: {x: -4.1337089538574219, y: -2.6886472702026367, zw: -2.6046760082244873}
+  - name: gpsr_start
+    type: misc/annotation
+    pose: {x: -4.4385051727294922, y: 0.33889347314834595, zw: -1.5707963705062866}
+  - name: sg_cabinet_front
+    type: misc/annotation
+    pose: {x: -2.6804695129394531, y: -0.45292526483535767, zw: 2.9503979682922363}
+  - name: sg_from_side
+    type: misc/annotation
+    pose: {x: -4.6429991722106934, y: -0.31364893913269043, zw: -0.0071802381426095963}
+  - name: sg_table
+    type: misc/annotation
+    pose: {x: -3.5015239715576172, y: -1.313922643661499, zw: 1.5584083795547488}
+# Office
+  - name: office_center
+    type: misc/annotation
+    pose: {x: -0.32547834515571594, y: 2.4976882934570312, zw: -0.011947673745453358}
+  - name: office_overview
+    type: misc/annotation
+    pose: {x: -1.766925573348999, y: 1.3789123296737671, zw: 0.69282972812652588}
+  - name: entry
+    type: misc/annotation
+    pose: {x: 1.03794264793396, y: 1.8350735902786255, zw: 0}
+# Stickler
+  - name: st_wp_0
+    type: misc/annotation
+    pose: {x: -2.9797778129577637, y: 2.1427316665649414, zw: 0.0088645862415432947}
+  - name: st_wp_1
+    type: misc/annotation
+    pose: {x: -1.644453763961792, y: 0.41801285743713379, zw: -0.9068981409072876}
+  - name: st_wp_2
+    type: misc/annotation
+    pose: {x: -2.784174919128418, y: -1.2624406814575195, zw: -2.3307492733001709}
+  - name: st_wp_3
+    type: misc/annotation
+    pose: {x: -4.6722946166992188, y: -2.2838168144226074, zw: 1.6020097732543943}
+  - name: st_wp_4
+    type: misc/annotation
+    pose: {x: -6.6694931983947754, y: 3.6558377742767334, zw: -0.6687922477722168}
+  - name: st_h_ns
+    type: misc/annotation
+    pose: {x: 1.1489443778991699, y: 2.0835452079772949, zw: -1.5854063034057622}
+  - name: st_h_nl
+    type: misc/annotation
+    pose: {x: -3.8586153984069824, y: 3.497321605682373, zw: -0.46147188544273382}
+  - name: st_h_fr
+    type: misc/annotation
+    pose: {x: -1.3202968835830688, y: -0.88812887668609619, zw: -1.0576938390731812}
+  - name: st_h_mh
+    type: misc/annotation
+    pose: {x: -6.6257567405700684, y: -0.86968684196472168, zw: 1.6008007526397707}
+#####################################################################
+# Models                                                            #
+#####################################################################
+# Bedroom
+  - name: side_table
+    type: competitions/german_open2025/side_table
+    position: {x: -1.5595731735229492, y: -2.333242654800415, z: 1.4267861843109131e-06}
+    orientation: {w: -0.99999109319433821, x: 1.1909377356951709e-07, y: -5.2501963162087226e-08, z: -0.0042206080101675932}
+    parameter:
+      category_storage:
+        category: toiletries
+        storage: on_top
+  - name: dresser
+    type: competitions/german_open2025/dresser
+    position: {x: 1.9420977830886841, y: -2.7947711944580078, z: 1.4901161193847656e-07}
+    orientation: {w: 0.70096694353619926, x: 4.3459255086583844e-08, y: -4.2168888181849308e-08, z: -0.71319376334171292}
+  - name: bed
+    type: competitions/german_open2025/bed
+    position: {x: 0.6417238712310791, y: -3.9597206115722656, z: 1.4901161193847656e-08}
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+# Hallway
+# Kitchen
+  - name: dishwasher_door
+    type: competitions/german_open2025/dishwasher_door
+    position: {x: 0, y: -0.27, z: 0.12}
+    orientation: {w: 0.5, x: 0.5, y: -0.5, z: -0.5}
+    frame_id: dishwasher
+    parameter:
+      link:
+        type: REVOLUTE
+        joint: 2
+        max: 1.57
+        min: -1.57
+  - name: dishwasher_drawer
+    type: competitions/german_open2025/dishwasher_drawer
+    pose: {x: 0, y: -0.5, zw: 0}
+    frame_id: dishwasher
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        joint: 1
+        max: 0.0
+        min: -0.5
+  - name: dishwasher
+    type: competitions/german_open2025/dishwasher_body
+    position: {x: -4.5221214294433594, y: 4.3157444000244141, z: 1.862645149230957e-09}
+    orientation: {w: 0.99996944858422765, x: -3.1345443309538011e-09, y: 1.8952746488650772e-09, z: 0.0078167703148879358}
+    parameter:
+      category_storage:
+        category: dishes
+        storage: on_top
+  - name: black_chair_diningRoom
+    type: competitions/german_open2025/black_chair
+    position: {x: -6.3029489517211914, y: 1.2129325866699219, z: 7.4505805969238281e-09}
+    orientation: {w: 0.97731053576441229, x: 1.2049260225057664e-08, y: -1.2870450505374556e-10, z: -0.21181151216087735}
+  - name: grey_chair_diningRoom
+    type: competitions/german_open2025/grey_chair
+    position: {x: -7.3434019088745117, y: 2.3362407684326172, z: 4.4703483581542969e-08}
+    orientation: {w: 0.8570757659152215, x: -3.0792919660408296e-08, y: -2.5549157904774541e-10, z: 0.51519038372317805}
+  - name: kitchen_table
+    type: competitions/german_open2025/dining_table
+    position: {x: -6.7517457008361816, y: 1.8493994474411011, z: 0.01}
+    orientation: {w: 0.33730274180531272, x: -5.6031900467742998e-08, y: 1.5463540052139174e-10, z: 0.94139622920989829}
+  - name: sink
+    type: competitions/german_open2025/kitchen_counter
+    position: {x: -3.5745205879211426, y: 4.1772584915161133, z: 2.6077032089233398e-08}
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+  - name: fridge
+    type: competitions/german_open2025/fridge
+    position: {x: -3.2843644618988037, y: 4.1752071380615234, z: 2.6077032089233398e-08}
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+    parameter:
+      category_storage:
+        category: cleaning_supplies
+        storage: on_top
+  - name: kitchen_counter_left
+    type: competitions/german_open2025/cube_counter
+    position: {x: -3.9999995231628418, y: 1.2078936100006104, z: 2.6077032089233398e-08}
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+    parameter:
+      category_storage:
+        category: food
+        storage: on_top
+  - name: trashbin
+    type: clf/trashbin
+    pose: {x: -3.2357645034790039, y: 3.081378698348999, zw: -1.5707963267948968}
+  - name: trashcan
+    type: clf/trashbin
+    pose: {x: -3.2347893714904785, y: 3.081378698348999, zw: -1.5707963267948968}
+# Living Room
+  - name: wall_4
+    type: competitions/german_open2025/rear_wall
+    position: {x: -4.0264720916748047, y: 0.68063342571258545, z: 6.3329935073852539e-08}
+    orientation: {w: 0.9999283372140686, x: -2.2032986593752654e-08, y: -1.0036470140796386e-08, z: -0.011971651360919384}
+  - name: wall_3
+    type: competitions/german_open2025/rear_wall
+    position: {x: -1.9405598640441895, y: -3.1445097923278809, z: 5.2154064178466797e-08}
+    orientation: {w: 0.70520648236129191, x: -5.0528986768625083e-08, y: -2.3603031378423116e-08, z: 0.70900198676421911}
+  - name: wall_2
+    type: competitions/german_open2025/rear_wall
+    position: {x: -6.4308724403381348, y: 0.66886389255523682, z: 0}
+    orientation: {w: 0.99999694208839707, x: -2.252834500419306e-08, y: -1.0080262664458275e-08, z: -0.0024730171561283707}
+  - name: wall_1
+    type: competitions/german_open2025/rear_wall
+    position: {x: -2.8119497299194336, y: 3.1630392074584961, z: 7.2643160820007324e-08}
+    orientation: {w: 0.71775521714492496, x: -5.0648883738650626e-08, y: -2.3117064419936537e-08, z: 0.69629551790977262}
+  - name: arm_chair
+    type: competitions/german_open2025/arm_chair
+    position: {x: -7.2676281929016113, y: 0.1544654369354248, z: 2.2351741790771484e-08}
+    orientation: {w: 0.95967810779781237, x: -3.5666387865210781e-08, y: -1.6134359303083472e-08, z: 0.28110127963708931}
+  - name: seat_1
+    type: misc/seating
+    position: {x: -6.9517984390258789, y: -3.4953880310058594, z: 2.2351741790771484e-08}
+    orientation: {w: 0.90308795869247238, x: -1.56254064884262e-08, y: -3.6319000540559409e-08, z: -0.42945563084521532}
+  - name: seat_2
+    type: misc/seating
+    position: {x: -6.5913505554199219, y: -3.9992690086364746, z: 1.3754470273852348e-07}
+    orientation: {w: 0.89488508088259255, x: -1.5214688226704997e-08, y: -3.5523675968491562e-08, z: -0.44629664127545754}
+  - name: seat_3
+    type: misc/seating
+    position: {x: -6.2263975143432617, y: -4.493133544921875, z: 5.9977173805236816e-07}
+    orientation: {w: -0.89748376675397612, x: -3.8964382964742199e-12, y: -5.2335227746452921e-08, z: 0.44104748997482329}
+  - name: livingRoom_shelf_door_left
+    type: competitions/german_open2025/shelf_door_left
+    frame_id: cabinet
+     # -> default to open door
+    position: {x: 0.4, y: 0.14, z: 0.575}
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        type: REVOLUTE # rotate
+        joint: 2 # Z Axis
+        max: 1.57 # pose.zw + maxworlds/clf_comfy.yaml
+        min: 0 # 0 == pose.zw
+  - name: livingRoom_shelf_door_right
+    type: competitions/german_open2025/shelf_door_right
+    frame_id: cabinet
+    # -> default to open door
+    position: {x: -0.4, y: 0.14, z: 0.575}
+    orientation: {x: 0, y: 1.0, z: 0.0 , w: 0.0}
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        type: REVOLUTE # rotate
+        joint: 2 # Z Axis
+        max: 1.57 # pose.zw + maxworlds/clf_comfy.yaml
+        min: 0 # 0 == pose.zw
+  - name: cabinet
+    type: competitions/german_open2025/livingRoom_shelf
+    position: {x: -2.4575455188751221, y: 0.46176084876060486, z: 8.1956386566162109e-08}
+    orientation: {w: 0.002569309843825196, x: -1.0944981919569873e-07, y: -1.260804623516996e-07, z: 0.99999669931800217}
+  - name: bar
+    type: competitions/german_open2025/side_table
+    position: {x: -6.4710431098937988, y: 0.39934542775154114, z: 1.3150274753570557e-06}
+    orientation: {w: -0.99999723428255161, x: 1.1902978939960274e-07, y: -5.3015823351968821e-08, z: -0.002351898643779412}
+    parameter:
+      category_storage:
+        category: drinks
+        storage: on_top
+  - name: sofa
+    type: competitions/german_open2025/couch
+    position: {x: -6.3586807250976562, y: -3.7659752368927002, z: 1.5702098608016968e-06}
+    orientation: {w: -0.4408409909340138, x: 1.5389211738010727e-07, y: 8.298619066189734e-08, z: -0.89758521640693611}
+  - name: couch_table
+    type: competitions/german_open2025/centre_table
+    position: {x: -5.722686767578125, y: -2.8923311233520508, z: 1.1026859283447266e-06}
+    orientation: {w: -0.4408409909340138, x: 1.5389211738010727e-07, y: 8.298619066189734e-08, z: -0.89758521640693611}
+    parameter:
+      category_storage:
+        category: fruits
+        storage: on_top
+  - name: yellow_chair_livingRoom
+    type: competitions/german_open2025/yellow_chair
+    position: {x: -6.3299646377563477, y: -2.2128243446350098, z: 3.3527612686157227e-07}
+    orientation: {w: -0.95327401901068598, x: 1.4708138110577853e-07, y: -1.5378756165763269e-08, z: -0.30210700865619206}
+  - name: coat_rack
+    type: competitions/german_open2025/coat_hanger
+    position: {x: -2.7376883029937744, y: -4.9348354339599609, z: 2.6077032089233398e-08}
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+  - name: tv_sideboard
+    type: competitions/german_open2025/tv_stand
+    pose: {x: -2.2097744941711426, y: -3.0851833820343018, zw: -1.5813126884877011}
+  - name: plant_livingRoom
+    type: competitions/german_open2025/plant
+    position: {x: -2.1225481033325195, y: -4.1078228950500488, z: 2.6077032089233398e-08}
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+# Office
+  - name: office_shelf_door_left
+    type: competitions/german_open2025/shelf_door_left
+    frame_id: bookshelf
+    # -> default to open door
+    position: {x: 0.4, y: 0.14, z: 0.575}
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        type: REVOLUTE # rotate
+        joint: 2 # Z Axis
+        max: 1.57 # pose.zw + maxworlds/clf_comfy.yaml
+        min: 0 # 0 == pose.zw
+  - name: office_shelf_door_right
+    type: competitions/german_open2025/shelf_door_right
+    frame_id: bookshelf
+    # -> default to open door
+    position: {x: -0.4, y: 0.14, z: 0.575}
+    orientation: {x: 0, y: 1.0, z: 0.0 , w: 0.0}
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        type: REVOLUTE # rotate
+        joint: 2 # Z Axis
+        max: 1.57 # pose.zw + maxworlds/clf_comfy.yaml
+        min: 0 # 0 == pose.zw
+  - name: bookshelf
+    type: competitions/german_open2025/office_shelf
+    position: {x: -0.10752220451831818, y: 0.73717135190963745, z: 9.4249844551086426e-07}
+    orientation: {w: 0.99999763242700945, x: -1.0988901105186167e-07, y: 5.8288003105868527e-08, z: 0.0021760377663024261}
+
+  - name: door_frame
+    type: competitions/german_open2025/door_frame
+    position: {x: 2.1791849136352539, y: 1.9538599252700806, z: 3.5390257835388184e-07}
+    orientation: {w: -0.71014509879242649, x: 1.6296685209493744e-07, y: 4.5390278888656028e-08, z: -0.70405535198666458}
+  - name: door
+    type: competitions/german_open2025/entrance_door
+    pose: {x: 0.425, y: 0, zw: 0}
+    frame_id: door_frame
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        type: REVOLUTE # rotate
+        joint: 2 # Z Axis
+        max: 1.57 # pose.zw + maxworlds/clf_comfy.yaml
+        min: -1.57 # 0 == pose.zw
+  - name: plant
+    type: competitions/german_open2025/plant
+    position: {x: -2.5763325691223145, y: 0.97822058200836182, z: 2.6077032089233398e-08}
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+  - name: office_chair
+    type: competitions/german_open2025/office_chair
+    position: {x: -1.7300314903259277, y: 3.5894625186920166, z: 0}
+    orientation: {w: -0.93545906666210454, x: 1.5106115148220026e-07, y: -8.388595319201805e-09, z: -0.35343505004405168}
+  - name: document_stand_office
+    type: competitions/german_open2025/document_stand
+    position: {x: -2.1527817249298096, y: 4.1650171279907227, z: 2.6077032089233398e-08}
+    orientation: {w: -0.89604603925743742, x: 5.5903946162309735e-08, y: -1.0070660003423728e-07, z: 0.44396114191564762}
+  - name: chair
+    type: competitions/german_open2025/weird_chair
+    position: {x: 0.78401201963424683, y: 3.8570156097412109, z: 2.5331974029541016e-07}
+    orientation: {w: -0.84599649368575114, x: 1.6050672866510905e-07, y: 1.819832628573504e-08, z: -0.53318845886927158}
+  - name: desk
+    type: competitions/german_open2025/office_table
+    position: {x: -1.1305309534072876, y: 3.1912107467651367, z: 0}
+    orientation: {w: -0.91755628926749311, x: 1.5387929342719771e-07, y: -2.0588181892251441e-09, z: -0.39760590542098956}
+    parameter:
+      category_storage:
+          category: snacks
+          storage: on_top
+
+
+  - name: wall2
+    type: competitions/german_open2025/rear_wall
+    pose: {x: -8.5525732040405273, y: 2.4558217525482178, zw: 0}
+  - name: wall1
+    type: competitions/german_open2025/rear_wall
+    position: {x: -8.9474964141845703, y: 0.93443393707275391, z: 0}
+    orientation: {w: 0.7087851883210422, x: -4.2035815561012609e-08, y: 3.8651856897203273e-10, z: 0.70542438065089808}
+    
+#####################################################################
+# Additional Models                                                 #
+#####################################################################
+additional_models:
+  - type: misc/annotation
+  - type: misc/room
+  - type: misc/seating
+  - type: object/clf/cornflakes
+  - type: object/clf/foodStorageBox
+  - type: object/nuernberg/apple_juice
+  - type: object/nuernberg/binder
+  - type: object/nuernberg/candle
+  - type: object/nuernberg/candle_holder_thick
+  - type: object/nuernberg/candle_holder_thin
+  - type: object/nuernberg/chocolate_peanuts
+  - type: object/nuernberg/cleaning_rag
+  - type: object/nuernberg/coke
+  - type: object/nuernberg/cotton_pads
+  - type: object/nuernberg/cracker
+  - type: object/nuernberg/creamer
+  - type: object/nuernberg/crisps
+  - type: object/nuernberg/cylinder_container
+  - type: object/nuernberg/dust_cloth
+  - type: object/nuernberg/frame
+  - type: object/nuernberg/glass_jar
+  - type: object/nuernberg/gum
+  - type: object/nuernberg/iced_tea
+  - type: object/nuernberg/instant_noodles
+  - type: object/nuernberg/kettle
+  - type: object/nuernberg/kitchen_cleaner
+  - type: object/nuernberg/kitchen_utensil_holder
+  - type: object/nuernberg/mezzo_mix
+  - type: object/nuernberg/milk
+  - type: object/nuernberg/money_box
+  - type: object/nuernberg/oat_milk
+  - type: object/nuernberg/pasta
+  - type: object/nuernberg/plant
+  - type: object/nuernberg/pot
+  - type: object/nuernberg/q_tips
+  - type: object/nuernberg/red_cabbage
+  - type: object/nuernberg/sprite
+  - type: object/nuernberg/sweetener
+  - type: object/nuernberg/tea
+  - type: object/nuernberg/tissue
+  - type: object/nuernberg/tomato_soup
+  - type: object/nuernberg/toothpaste
+  - type: object/nuernberg/vase
+  - type: object/unknown
+  - type: object/ycb/apple
+  - type: object/ycb/banana
+  - type: object/ycb/bowl
+  - type: object/ycb/fork
+  - type: object/ycb/knife
+  - type: object/ycb/lemon
+  - type: object/ycb/mug
+  - type: object/ycb/orange
+  - type: object/ycb/peach
+  - type: object/ycb/pear
+  - type: object/ycb/plate
+  - type: object/ycb/plum
+  - type: object/ycb/sponge
+  - type: object/ycb/spoon
+  - type: object/ycb/strawberry

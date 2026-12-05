@@ -1,0 +1,18 @@
+entities:
+
+- name: sim_table
+  type: example/simple_table
+  pose: {x: 0, y: 0, zw: 0}
+
+- name: sim_table_s
+  type: example/simple_table_small
+  pose: {x: 0, y: 1, zw: 0}
+
+- name: sim_shelf
+  type: example/simple_shelf
+  pose: {x: 0.5, y: 2, zw: 0}
+
+- name: machine
+  type: eval/senseo
+  position: {x: 0.0, y: 0.0, z: .75}
+  orientation: {x: 0, y: 0, z: 1, w: 0}

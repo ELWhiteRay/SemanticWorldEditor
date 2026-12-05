@@ -1,0 +1,218 @@
+entities:
+#####################################################################
+# Rooms                                                             #
+#####################################################################
+  - name: arena
+    type: misc/room
+    parameter:
+      room:
+        - {x: -4.1663227081298828, y: -5.3753175735473633, z: 0}
+        - {x: -4.4165863990783691, y: -1.2521110773086548, z: 0}
+        - {x: -3.0507044792175293, y: 0.18202464282512665, z: 0}
+        - {x: 1.4337224960327148, y: 0.25931018590927124, z: 0}
+        - {x: 1.208879828453064, y: -5.109675407409668, z: 0}
+#####################################################################
+# Viewpoints                                                        #
+##################################################################### 
+  - name: host
+    type: misc/annotation
+    pose: {x: -0.48887184262275696, y: -2.6212868690490723, zw: 1.032095193862915}
+  - name: start
+    type: misc/annotation
+    pose: {x: -0.44820421934127808, y: -3.6161520481109619, zw: 1.6063151359558105}
+  - name: entry
+    type: misc/annotation
+    pose: {x: -2.6072051525115967, y: 0.26706668734550476, zw: 1.5788809061050415}
+  - name: seats
+    type: misc/annotation
+    pose: {x: -2.8502893447875977, y: -2.2060916423797607, zw: -1.8248720169067385}
+  - name: drawervp
+    type: misc/annotation
+    pose: {x: -0.83264327049255371, y: -0.56507956981658936, zw: 0.12290108203887941}
+  - name: trashbin_vp
+    type: misc/annotation
+    pose: {x: -3.341930627822876, y: -1.6147468090057373, zw: 2.8320169448852539}
+#####################################################################
+# Models                                                            #
+#####################################################################
+  - name: rear_wall0
+    type: clf/bierbank
+    position: {x: -1.1084263324737549, y: -5.4382829666137695, z: 0.0}
+    orientation: {w: 0.72309466043050308, x: -7.90188591573666e-10, y: -4.3153396609436344e-08, z: -0.69074895009467352}
+  - name: rear_wall1
+    type: clf/bierbank
+    pose: {x: -3.4536504745483398, y: -5.4241490364074707, zw: 1.6208622307699727}
+  - name: rear_wall2
+    type: clf/bierbank
+    position: {x: -3.9013609886169434, y: -0.39008027315139771, z: 0}
+    orientation: {w: 0.91631924206106508, x: -9.6295381833033979e-10, y: -5.4793594900552966e-08, z: -0.40044855678180741}
+  - name: rear_wall3
+    type: clf/bierbank
+    position: {x: -0.91532635688781738, y: 0.37990307807922363, z: 0.0}
+    orientation: {w: 0.70986655327171455, x: -1.3681681912544538e-09, y: -4.222524727881796e-08, z: -0.70433619568082284}
+  - name: rear_wall4
+    type: clf/bierbank
+    pose: {x: -1.1208021640777588, y: -0.6320837140083313, zw: 0.075964846095904454}
+  - name: rear_wall5
+    type: clf/bierbank
+    position: {x: 0.62556499242782593, y: -5.2677950859069824, z: 0.0}
+    orientation: {w: 0.68493497548452587, x: 2.3365641079540899e-11, y: -4.1472969166026654e-08, z: 0.72860419938263477}
+  - name: rear_wall6
+    type: clf/bierbank
+    position: {x: -4.6523776054382324, y: -2.2319705486297607, z: 0.0}
+    orientation: {w: 0.042561262699726675, x: -4.1464991554366306e-10, y: -2.3406627838413519e-09, z: -0.99909385891286762}
+  - name: rear_wall7
+    type: clf/bierbank
+    pose: {x: -4.3471007347106934, y: -4.3073949813842773, zw: 0.08192510729557595}
+  - name: rear_wall8
+    type: clf/bierbank
+    position: {x: 0.65859079360961914, y: 0.39762890338897705, z: 0.0}
+    orientation: {w: 0.71551032596512154, x: -1.0336188820509368e-09, y: -4.2207816924981112e-08, z: -0.69860215676541104}
+  - name: rear_wall9
+    type: clf/bierbank
+    position: {x: -0.964774489402771, y: -4.3790874481201172, z: 0.0}
+    orientation: {w: 0.99943864402796789, x: -5.806217177046249e-10, y: -6.0118004830984569e-08, z: 0.03350219132435004}
+  - name: rear_wall
+    type: clf/rear_wall
+    position: {x: 1.4374732971191406, y: -3.4336686134338379, z: 0.0}
+    orientation: {w: 0.99987439010601398, x: -9.0755761935827614e-10, y: -5.9912663678724202e-08, z: 0.015849416712399551}
+
+  - name: seat_1
+    type: misc/seating
+    position: {x: -3.7431011199951172, y: -3.880119800567627, z: 0.0}
+    orientation: {w: 0.90293854140944396, x: -1.5657847259689123e-08, y: -3.6370292684531087e-08, z: -0.42976969464747555}
+  - name: seat_2
+    type: misc/seating
+    position: {x: -2.853020191192627, y: -4.3621439933776855, z: 0.0}
+    orientation: {w: 0.99912200110194993, x: -2.1605995703842435e-08, y: -4.9199645374958245e-08, z: -0.041895428318997049}
+
+  - name: trashbin
+    type: clf/trashbin
+    pose: {x: -4.2670145034790039, y: -1.2560219764709473, zw: -0.39550657726798499}
+    
+  - name: side_table
+    type: clf/side_table
+    position: {x: -1.510496973991394, y: -0.12256669998168945, z: 0}
+    orientation: {w: 0.80848971797252978, x: -4.7571797609071206e-08, y: -2.336455404801907e-08, z: 0.58851030231653245}
+    parameter:
+      category_storage:
+        category: food
+        storage: on_top
+  - name: shelf
+    type: clf/red_billy
+    position: {x: 1.0650607347488403, y: -3.1847610473632812, z: 0.0}
+    orientation: {w: -0.68568365992654146, x: 1.4915157829348869e-10, y: 4.2053251073432109e-08, z: -0.72789966239155612}
+    parameter:
+      category_storage:
+        category: snacks
+        storage: shelf_3
+  - name: ikea_table
+    type: clf/office_table_1m40
+    position: {x: 0.1193244606256485, y: -4.6935272216796875, z: 0.0}
+    orientation: {w: 0.7174819424899137, x: -3.0510434641138703e-10, y: -4.2806869248547143e-08, z: -0.69657710427554131}
+    parameter:
+      category_storage:
+        category: dishes
+        storage: on_top
+      markers:
+        - id: 10
+          size: 0.14
+          position:
+            pose: {x: 0.0, y: 0.52, z: 0.7502}
+            orientation: {w: 0., x: 0, y: 0, z: 1}
+  - name: couch_table
+    type: clf/couch_table
+    position: {x: -3.0656678676605225, y: -3.3388493061065674, z: 0.0}
+    orientation: {w: 0.21966652337228049, x: -2.290282783354691e-08, y: 2.3063922080875582e-08, z: 0.97557501941651537}
+    parameter:
+      category_storage:
+        category: fruits
+        storage: on_top
+  - name: kitchen_counter
+    type: clf/cupro_kitchen/parts/stl_base
+    position: {x: 1.5446512699127197, y: -0.71629589796066284, z: 0.17207476496696472}
+    orientation: {w: -0.73067370637566331, x: 1.0199102560597512e-08, y: 5.2474158404789701e-08, z: 0.68272683762339981}
+    parameter:
+      category_storage:
+        category: cleaning_supplies
+        storage: counter_top
+#####################################################################
+# Attached                                                            #
+#####################################################################
+  - name: dishwasher_drawer
+    type: clf/cupro_kitchen/parts/dishwasher_drawer
+    position: {x: -0.245, y: -.49, z: 0.5}
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+    frame_id: kitchen_counter
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        joint: 1
+        max: 0.0
+        min: -0.5
+  - name: upper_left_drawer
+    type: clf/cupro_kitchen/parts/drawer_60x20
+    position: {x: -0.6, y: 0, z: 0.60}
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+    parameter:
+      link:
+        parent: kitchen_counter
+        joint: 1
+        max: 0.0
+        min: -0.435
+  - name: shelf_door_left
+    type: clf/red_billy_door_left
+    frame_id: shelf
+    # -> default to open door
+    position: {x: 0.4, y: 0.14, z: 1.54}
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        type: REVOLUTE # rotate
+        joint: 2 # Z Axis
+        max: 1.57 # pose.zw + maxworlds/clf_comfy.yaml
+        min: 0 # 0 == pose.zw
+  - name: shelf_door_right
+    type: clf/red_billy_door
+    frame_id: shelf
+    # -> default to open door
+    position: {x: -0.4, y: 0.14, z: 1.54}
+    orientation: {x: 0, y: 1.0, z: 0.0 , w: 0.0}
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        type: REVOLUTE # rotate
+        joint: 2 # Z Axis
+        max: 1.57 # pose.zw + maxworlds/clf_comfy.yaml
+        min: 0 # 0 == pose.zw
+  
+#####################################################################
+# Additional Models                                                 #
+#####################################################################
+additional_models:
+- type: "object/ycb/bleach_cleanser"
+- type: "object/clf/dish_soap"
+- type: "object/clf/soap"
+- type: "object/ycb/sponge"
+- type: "object/clf/washcloth"
+- type: "object/ycb/plate"
+- type: "object/ycb/knife"
+- type: "object/ycb/spoon"
+- type: "object/ycb/fork"
+- type: "object/ycb/mug"
+- type: "object/ycb/bowl"
+- type: "object/ycb/orange"
+- type: "object/ycb/peach"
+- type: "object/ycb/strawberry"
+- type: "object/ycb/apple"
+- type: "object/ycb/banana"
+- type: "object/ycb/pear"
+- type: "object/ycb/lemon"
+- type: "object/ycb/plum"
+- type: "object/clf/pringles"
+- type: "object/ycb/mustard_bottle"
+- type: "object/clf/cornflakes"
+- type: "object/clf/hagelslag"
+- type: "object/clf/milk"
+- type: "object/clf/apple_juice"
+- type: "object/clf/fanta"
+- type: "object/clf/coke"
+- type: "object/clf/spezi"
+- type: "object/clf/block_soap"

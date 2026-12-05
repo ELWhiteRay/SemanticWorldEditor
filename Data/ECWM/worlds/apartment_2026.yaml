@@ -1,0 +1,72 @@
+entities:
+  - name: wall_3
+    type: walls/csra/wall_3
+    pose: {x: 2.9809396266937256, y: -0.33620479702949524, zw: -3.1415926535897931}
+  - name: wall_1
+    type: walls/csra/wall_1
+    pose: {x: 5.7772703170776367, y: 0.080146186053752899, zw: 1.5782035679609925}
+  - name: wall_2
+    type: walls/csra/wall_2
+    pose: {x: 8.617314338684082, y: -1.8257712125778198, zw: 0}
+  - name: arena
+    type: misc/room
+    pose: {x: 5.8264594080113765, y: -1.6522493068465918, zw: 0}
+    parameter:
+      room:
+        - {x: 3.0211319923400879, y: 0.01456165499985218, z: 0}
+        - {x: 8.5011453628540039, y: 0.01456165499985218, z: 0}
+        - {x: 8.5154905319213867, y: -3.5574886798858643, z: 0}
+        - {x: 4.240506649017334, y: -3.5144519805908203, z: 0}
+        - {x: 4.3265800476074219, y: -2.2950770854949951, z: 0}
+        - {x: 2.3755805492401123, y: -2.1803123950958252, z: 0}
+        - {x: 2.5907645225524902, y: -1.2048131227493286, z: 0}
+        - {x: 2.5907645225524902, y: -0.63098973035812378, z: 0}
+        - {x: 3.0354776382446289, y: -0.63098973035812378, z: 0}
+  - name: kitchen_counter
+    type: competitions/robomock26/kitchen_counter
+    position: {x: 2.7837944030761719, y: -1.0017319917678833, z: 2.0116567611694336e-07}
+    orientation: {w: 0.70877965827204858, x: -4.2099754527813282e-08, y: -4.8209089935489985e-10, z: 0.70542993700278722}
+  - name: dining_table
+    type: demos/csra/glass_table
+    position: {x: 4.4967689514160156, y: -0.59947508573532104, z: 2.6356428861618042e-07}
+    orientation: {w: 0.0034281498773485069, x: 3.4576963023575634e-10, y: 5.4510174553627538e-10, z: -0.99999412387694486}
+
+  - name: bowl
+    type: object/ycb/bowl
+    position: {x: -0.14580732655958706, y: -0.03185138258297382, z: 0.036915730587438245}
+    orientation: {w: 0.86441625602636851, x: 0.027486186402596736, y: -0.022278381976074423, z: 0.50153037751558549}
+    frame_id: kitchen_counter/on_top_left
+  - name: mug
+    type: object/ycb/mug
+    position: {x: 0.069962032740592428, y: -0.10119839948086584, z: 0.0533340009071675}
+    orientation: {w: 0.86809646636054461, x: 0.034794863711719082, y: -0.065507767638901607, z: 0.49082234559011917}
+    frame_id: kitchen_counter/on_top_left
+  - name: mustard
+    type: object/ycb/mustard_bottle
+    position: {x: 0.069962032740592428, y: -0.029999999999999999, z: 0.0533340009071675}
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+    frame_id: kitchen_counter/on_top_left
+    
+additional_models:
+  - type: misc/annotation
+  - type: object/ycb/banana
+  - type: object/ycb/bleach_cleanser
+  - type: object/ycb/bowl
+  - type: object/ycb/cracker_box
+  - type: object/ycb/extra_large_clamp
+  - type: object/ycb/foam_brick
+  - type: object/ycb/gelatin_box
+  - type: object/ycb/large_clamp
+  - type: object/ycb/large_marker
+  - type: object/ycb/master_chef_can
+  - type: object/ycb/mug
+  - type: object/ycb/mustard_bottle
+  - type: object/ycb/pitcher_base
+  - type: object/ycb/potted_meat_can
+  - type: object/ycb/power_drill
+  - type: object/ycb/pudding_box
+  - type: object/ycb/scissors
+  - type: object/ycb/sugar_box
+  - type: object/ycb/tomato_soup_can
+  - type: object/ycb/tuna_fish_can
+  - type: object/ycb/wood_block

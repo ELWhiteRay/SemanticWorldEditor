@@ -1,0 +1,9 @@
+entities:
+
+- name: bookcase
+  type: example/single_shelf
+  pose: {x: 1, y: 1, zw: 0}
+
+- name: table
+  type: example/simple_table
+  pose: {x: 0, y: 0, zw: 1.4}

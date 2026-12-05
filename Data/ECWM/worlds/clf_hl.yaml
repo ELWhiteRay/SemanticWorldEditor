@@ -1,0 +1,114 @@
+entities:
+#####################################################################
+# Models                                                            #
+#####################################################################
+  - name: ikea_table
+    type: clf/ikea_table
+    position: {x: -2.0592479705810547, y: 1.5664138793945312, z: 1.4528632164001465e-07}
+    orientation: {w: 0.70613249887973573, x: -4.0735080111698053e-11, y: -4.18752373614712e-08, z: -0.70807972293087051}
+    parameter:
+      markers:
+        - id: 10
+          size: 0.14
+          position:
+            pose: {x: 0.0, y: 0.52, z: 0.7502}
+            orientation: {w: 0., x: 0, y: 0, z: 1}
+  
+  - name: coffee_machine
+    type: clf/coffee_machine
+    position: {x: 0.09145238995552063, y: 3.9009172916412354, z: 0.01}
+    orientation: {w: -0.99994989706036441, x: 3.0017148590093302e-08, y: 2.9531666759121127e-08, z: 0.010010163283625896}
+
+  - name: side_table
+    type: clf/side_table
+    position: {x: -1.4511041641235352, y: 4.00433349609375, z: 0}
+    orientation: {w: 0.99997673641421769, x: -1.9085156227000653e-08, y: -6.8910187441533208e-09, z: -0.0068210432024832374}
+
+  - name: kitchen_counter
+    type: clf/cupro_kitchen/parts/stl_base
+    position: {x: 1.017006516456604, y: 2.4345734119415283, z: 0.17207455635070801}
+    orientation: {w: -0.70619525668688465, x: 1.4497039451357833e-09, y: 4.136294283338393e-08, z: 0.70801713216061624}
+    parameter:
+      category_storage:
+        category: dishes
+        storage: left_counter_top
+  
+  - name: dishwasher_drawer
+    type: clf/cupro_kitchen/parts/dishwasher_drawer
+    position: {x: -0.245, y: -.49, z: 0.5}
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+    frame_id: kitchen_counter
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        joint: 1
+        max: 0.0
+        min: -0.5
+
+  - name: upper_left_drawer
+    type: clf/cupro_kitchen/parts/drawer_60x20
+    position: {x: -0.6, y: 0, z: 0.60}
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+    parameter:
+      link:
+        parent: kitchen_counter
+        joint: 1
+        max: 0.0
+        min: -0.435
+  
+  - name: trashbin
+    type: clf/trashbin
+    pose: {x: 0.66205161809921265, y: 0.99784642457962036, zw: -0.39550657726798499}
+
+  - name: hettich_drawer
+    type: clf/hettich_drawer/parts/body
+    pose: {x: -0.74870634078979492, y: 4.0083527565002441, zw: -0.00046527396513848399}
+
+
+  - name: hettich_drawer_drawer
+    type: clf/hettich_drawer/parts/drawer
+    position: {x: 0.0, y: -0.1475, z: 0.405} # z-Wert überprüfen
+    orientation: {w: 1.0, x: 0.0, y: 0.0, z: 0.0}
+    frame_id: hettich_drawer
+    parameter:
+      link:
+        joint: 1
+        max: 0.0
+        min: -0.46 # Auszugstiefe überprüfen
+
+#####################################################################
+# Viewpoints                                                        #
+#####################################################################     
+  - name: trashbin_vp
+    type: misc/annotation
+    pose: {x: -0.10155503451824188, y: 0.43267989158630371, zw: 0.62006306648254395}
+  - name: start
+    type: misc/annotation
+    pose: {x: -0.57536810636520386, y: -0.21681463718414307, zw: 1.5763500928878782}
+
+#####################################################################
+# Additional Models                                                 #
+#####################################################################
+additional_models:
+- type: "object/ycb/apple"
+- type: "object/clf/apple_juice"
+- type: "object/ycb/banana"
+- type: "object/ycb/bowl"
+- type: "object/clf/coke"
+- type: "object/clf/cornflakes"
+- type: "object/ycb/mug"
+- type: "object/clf/fanta"
+- type: "object/ycb/fork"
+- type: "object/clf/hagelslag"
+- type: "object/ycb/knife"
+- type: "object/clf/milk"
+- type: "object/ycb/mustard_bottle"
+- type: "object/ycb/orange"
+- type: "object/ycb/peach"
+- type: "object/ycb/pear"
+- type: "object/ycb/plate"
+- type: "object/ycb/plum"
+- type: "object/clf/pringles"
+- type: "object/clf/spezi"
+- type: "object/ycb/spoon"
+- type: "object/ycb/strawberry"
+- type: "object/unknown"

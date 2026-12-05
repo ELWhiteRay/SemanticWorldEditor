@@ -1,0 +1,344 @@
+entities:
+  - name: look_at_cabinet
+    type: misc/annotation
+    pose: {x: 4.4643621444702148, y: 1.8693708181381226, zw: 1.6135311126708984}
+  - name: waitbag
+    type: misc/annotation
+    pose: {x: 4.6057319641113281, y: -3.0326173305511475, zw: 0}
+  - name: finals__00__p
+    type: misc/annotation
+    pose: {x: 0.57221889495849609, y: 0.032929778099060059, zw: -0.029402961954474449}
+  - name: finals__01__p
+    type: misc/annotation
+    pose: {x: 1.9121468067169189, y: 0.80484509468078613, zw: 1.5546685457229614}
+  - name: finals__02__e__dishwasher
+    type: misc/annotation
+    pose: {x: 1.8830180168151855, y: 1.955435037612915, zw: -3.1165981292724609}
+  - name: finals__03__e__washing_machine
+    type: misc/annotation
+    pose: {x: 1.8975822925567627, y: 1.8534841537475586, zw: 2.2035453319549561}
+  - name: finals__04__e__kitchen_counter
+    type: misc/annotation
+    pose: {x: 1.984968900680542, y: 1.8534841537475586, zw: 0.38970851898193359}
+  - name: finals__05__p
+    type: misc/annotation
+    pose: {x: 3.0336079597473145, y: 1.3437288999557495, zw: 0.24781143665313726}
+  - name: finals__06__e__cabinet
+    type: misc/annotation
+    pose: {x: 4.5337448120117188, y: 2.0719506740570068, zw: 1.5971060991287231}
+  - name: finals__07__e__dining_table
+    type: misc/annotation
+    pose: {x: 4.5191802978515625, y: 1.7660975456237793, zw: -0.043451175093650832}
+  - name: finals__08__e__bar
+    type: misc/annotation
+    pose: {x: 6.2523479461669922, y: 0.70289373397827148, zw: -0.78539854288101196}
+  - name: finals__09__e__side_table
+    type: misc/annotation
+    pose: {x: 6.6164579391479492, y: 0.64463603496551514, zw: -2.1708455085754395}
+  - name: finals__10__e__dining_table
+    type: misc/annotation
+    pose: {x: 6.4562492370605469, y: 0.63007175922393799, zw: 1.7955068349838257}
+  - name: finals__11__p
+    type: misc/annotation
+    pose: {x: 5.1745791435241699, y: -0.63703423738479614, zw: 1.5246750116348269}
+  - name: finals__12__p
+    type: misc/annotation
+    pose: {x: 5.1891436576843262, y: -0.63703423738479614, zw: -1.2746806144714355}
+  - name: finals__13__e__couch_table
+    type: misc/annotation
+    pose: {x: 5.6260771751403809, y: -1.8604466915130615, zw: -0.46364721655845653}
+  - name: finals__14__e__dresser
+    type: misc/annotation
+    pose: {x: 5.5678195953369141, y: -1.7584953308105469, zw: -2.4719533920288086}
+  - name: finals__15__e__desk
+    type: misc/annotation
+    pose: {x: 5.8736724853515625, y: -3.3023252487182617, zw: -1.7506504058837891}
+  - name: find_trash_floor
+    type: misc/annotation
+    pose: {x: 5.152714729309082, y: 2.5463290214538574, zw: -2.3493328094482422}
+  - name: dining_room_lamp
+    type: misc/annotation
+    pose: {x: 7.771510124206543, y: 2.2047915458679199, zw: 0.58088880777359031}
+  - name: hallway_lamp
+    type: misc/annotation
+    pose: {x: 1.9364829063415527, y: 0.47192636132240295, zw: -1.8115298748016357}
+  - name: living_room_lamp
+    type: misc/annotation
+    pose: {x: 6.1296815872192383, y: -1.9910681247711182, zw: 0.36704409122467041}
+  - name: seats
+    type: misc/annotation
+    pose: {x: 5.8736810684204102, y: -2.2872886657714844, zw: -0.034351684153079987}
+  - name: gpsr_start
+    type: misc/annotation
+    pose: {x: 4.4433298110961914, y: 0.029829919338226318, zw: -3.1267390251159668}
+  - name: dishwasher_viewpoint
+    type: misc/annotation
+    pose: {x: 1.3368873596191406, y: 1.4238373041152954, zw: 3.1104323863983154}
+  - name: trashbin_vp
+    type: misc/annotation
+    pose: {x: 4.3754291534423828, y: 2.1695656776428223, zw: 2.4945595264434814}
+  - name: entry
+    type: misc/annotation
+    pose: {x: 1.9791821241378784, y: 0.066983550786972046, zw: 3.141592264175415}
+  - name: washing_machine
+    type: misc/annotation
+    pose: {x: 1.8975822925567627, y: 1.8534841537475586, zw: 2.2035453319549561}
+  - name: find_trash_floor_scnd
+    type: misc/annotation
+    pose: {x: 5.1833453178405762, y: 0.90784907341003418, zw: 2.2971830368041992}
+  - name: look_at_kitchencounter
+    type: misc/annotation
+    pose: {x: 3.22945237159729, y: 1.299828052520752, zw: 1.5729309320449831}
+  - name: chair
+    type: misc/seating
+    position: {x: 8.4116325378417969, y: -0.010613977909088135, z: 2.5928020477294922e-06}
+    orientation: {w: 0.91035001606250743, x: -7.9783006110724904e-08, y: 1.1470801977128425e-08, z: 0.41383915746940408}
+  - name: seat_4
+    type: misc/seating
+    position: {x: 7.1310482025146484, y: 1.6653859615325928, z: 1.0952353477478027e-06}
+    orientation: {w: 0.69657114635987294, x: -9.8445237769765006e-08, y: -9.2812687545230726e-09, z: 0.71748772676533135}
+  - name: seat_2
+    type: misc/seating
+    position: {x: 5.5002646446228027, y: 1.7026004791259766, z: 1.4901161193847656e-08}
+    orientation: {w: 0.72090901525805617, x: 4.0369028332753192e-08, y: 3.4058327421214546e-09, z: -0.69302971921820078}
+  - name: armchair_2
+    type: misc/seating
+    position: {x: 7.3119630813598633, y: -3.444875955581665, z: 1.6167759895324707e-06}
+    orientation: {w: 0.95078586886170069, x: -2.3136838065911566e-08, y: -5.457251680117766e-08, z: 0.3098487236909287}
+  - name: armchair_1
+    type: misc/seating
+    position: {x: 7.0922727584838867, y: -1.2040947675704956, z: 1.4901161193847656e-08}
+    orientation: {w: 0.20447152332916366, x: 7.5092080642025773e-10, y: -1.2213007183559397e-08, z: 0.97887251271422027}
+  - name: desk2
+    type: competitions/robomock26/working_table2
+    position: {x: 7.7942714691162109, y: -4.350337028503418, z: 3.7252902984619141e-09}
+    orientation: {w: 0.001113440698489049, x: -4.7509883782980723e-10, y: -5.2917508002431345e-10, z: -0.99999938012471334}
+  - name: desk
+    type: competitions/robomock26/working_table1
+    position: {x: 5.7938294410705566, y: -4.355586051940918, z: 9.2387199401855469e-07}
+    orientation: {w: 0.99995653411810104, x: -2.6423678872177553e-08, y: -1.8286666145577964e-08, z: -0.0093236191746573719}
+  - name: dishwasher_door
+    type: competitions/robomock26/dishwasher_door
+    position: {x: 0, y: -0.21, z: 0.255} # y=-breite/2 +breiteTür/2, z=höhe wo tür anfängt
+    orientation: {w: 0.5, x: 0.5, y: -0.5, z: -0.5}
+    frame_id: dishwasher
+    parameter:
+      link:
+        type: REVOLUTE
+        joint: 2
+        max: 1.57
+        min: -1.57
+  - name: dishwasher_drawer
+    type: competitions/robomock26/dishwasher_drawer
+    pose: {x: 0, y: -0.0, zw: 0} #
+    frame_id: dishwasher
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        joint: 1
+        max: 0.0
+        min: -0.5
+  - name: dishwasher_drawer_lower
+    type: competitions/robomock26/dishwasher_drawer_lower
+    # rausziehen: y = -0.54
+    position: {x: 0, y: 0.0, z: 0.27} # z = abstand vom boden ffs
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+    #pose: {x: 0, y: -0.5, zw: 0}
+    frame_id: dishwasher
+    parameter:
+      link: # Limits Movement via ~WorldServices/move_entity 
+        joint: 1
+        max: 0.0
+        min: -0.5
+  - name: kitchen_counter
+    type: competitions/robomock26/kitchen_counter
+    position: {x: 3.140516996383667, y: 2.2580442428588867, z: 3.7252902984619141e-08}
+    orientation: {w: 0.70877965827204858, x: -4.2099754527813282e-08, y: -4.8208129592620254e-10, z: 0.70542993700278722}
+  - name: kitchen_refrigerator
+    type: competitions/robomock26/kitchen_refrigerator
+    position: {x: 0.51773965358734131, y: 2.0235023498535156, z: 0}
+    orientation: {w: 0.71013726470545635, x: -4.1642274664164263e-08, y: -4.8257794839949275e-10, z: 0.70406325374688516}
+  - name: kitchen_oven
+    type: competitions/robomock26/kitchen_oven
+    position: {x: 1.8971235752105713, y: 2.9880576133728027, z: 0}
+    orientation: {w: 0.70672207762513739, x: -4.2308680818546199e-08, y: -7.0554090040114682e-10, z: 0.70749127556260893}
+  - name: dishwasher
+    type: competitions/robomock26/dishwasher
+    position: {x: 0.56278550624847412, y: 1.7339788675308228, z: 3.5576522350311279e-07}
+    orientation: {w: 0.70985645995637481, x: -4.6283454127010272e-08, y: 6.2306122198315443e-10, z: 0.70434636810180362}
+  - name: cabinet
+    type: competitions/robomock26/shelf
+    position: {x: 4.427527904510498, y: 3.0427048206329346, z: 1.8449500203132629e-06}
+    orientation: {w: -0.0020340590530807251, x: 8.1365569108086778e-08, y: -1.513866211567279e-08, z: -0.99999793129974113}
+    parameter:
+      category_storage:
+        category: stocks
+        storage: shelf_2
+  - name: side_table
+    type: competitions/robomock26/stool
+    position: {x: 6.0038580894470215, y: -0.36943605542182922, z: 2.384185791015625e-07}
+    orientation: {w: 0.0019943099036485567, x: 6.4538217813767139e-10, y: -1.6989687066270616e-10, z: -0.99999801136202682}
+    parameter:
+      category_storage:
+        category: snacks
+        storage: on_top
+  - name: dresser
+    type: competitions/robomock26/stool
+    position: {x: 4.5949325561523438, y: -2.484583854675293, z: 8.7916851043701172e-07}
+    orientation: {w: -0.0020146665570880133, x: -2.8856291495204631e-08, y: 3.0264324292607012e-08, z: 0.9999979705572718}
+  - name: bar
+    type: competitions/robomock26/round_table
+    position: {x: 7.0661320686340332, y: -0.1596258282661438, z: 1.601874828338623e-07}
+    orientation: {w: 0.70832687690378526, x: 1.6348411530520224e-10, y: -4.0675015481651173e-11, z: -0.70588457658156112}
+    parameter:
+      category_storage:
+        category: drinks
+        storage: on_top
+  - name: trashbin
+    type: competitions/robomock26/trashbin
+    position: {x: 3.774446964263916, y: 2.5585448741912842, z: 0}
+    orientation: {w: 0.99984558554726555, x: -1.4333701708010158e-08, y: -3.4489683280741479e-09, z: -0.017572850128695489}
+  - name: dining_table
+    type: competitions/robomock26/glass_table
+    position: {x: 6.2535481452941895, y: 1.7018171548843384, z: 3.7159770727157593e-07}
+    orientation: {w: 0.70921996632842099, x: -2.18468332682908e-10, y: -4.1716832911847685e-08, z: -0.70498726184315674}
+  - name: couch_table
+    type: competitions/robomock26/couch_table
+    position: {x: 6.9383516311645508, y: -2.3634183406829834, z: 0}
+    orientation: {w: 0.78477418810103949, x: -8.5645047033026826e-09, y: 6.3406319397086825e-10, z: -0.61978179522341115}
+    parameter:
+      category_storage:
+        category: fruits
+        storage: on_top
+  - name: couch
+    type: competitions/robomock26/couch
+    position: {x: 8.4714565277099609, y: -2.217766284942627, z: 6.1932951211929321e-07}
+    orientation: {w: 0.70877965827204858, x: -4.2099754527813282e-08, y: -4.8206092333468884e-10, z: 0.70542993700278722}
+  - name: washingmachine
+    type: competitions/robomock26/washingmachine
+    position: {x: 1.3167870044708252, y: 2.7879467010498047, z: 6.3329935073852539e-08}
+    orientation: {w: 0.70877965827204858, x: -4.2099754527813282e-08, y: -4.8209961460522036e-10, z: 0.70542993700278722}
+  - name: arena
+    type: misc/room
+    pose: {x: 5.2699492006103243, y: -0.22294301390383275, zw: 0}
+    parameter:
+      room:
+        - {x: 0.35375213623046875, y: 3.3390562534332275, z: 0}
+        - {x: 0.3100590705871582, y: -0.9720158576965332, z: 0}
+        - {x: 4.3298425674438477, y: -1.0594029426574707, z: 0}
+        - {x: 4.2424559593200684, y: -4.7587685585021973, z: 0}
+        - {x: 8.9613323211669922, y: -4.8461556434631348, z: 0}
+        - {x: 8.9758968353271484, y: 3.0477676391601562, z: 0}
+  - name: living_room
+    type: misc/room
+    pose: {x: 6.6300971089569884, y: -2.8346345657255472, zw: 0}
+    parameter:
+      room:
+        - {x: 5.6696872711181641, y: -0.76869237422943115, z: 9.5367431640625e-07}
+        - {x: 8.9211931228637695, y: -0.94147241115570068, z: -9.5367431640625e-07}
+        - {x: 9.0010738372802734, y: -4.9001235961914062, z: 0}
+        - {x: 4.2709827423095703, y: -4.7279243469238281, z: 0}
+        - {x: 4.3251724243164062, y: -0.81160449981689453, z: 0}
+  - name: dining_room
+    type: misc/room
+    pose: {x: 6.3722758676077955, y: 1.3841679574702845, zw: 0}
+    parameter:
+      room:
+        - {x: 3.3941729068756104, y: 3.1537926197052002, z: 0}
+        - {x: 8.9826450347900391, y: 3.0871329307556152, z: -9.5367431640625e-07}
+        - {x: 8.9459562301635742, y: -0.56035029888153076, z: 9.5367431640625e-07}
+        - {x: 4.7646675109863281, y: -0.59096121788024902, z: 0}
+        - {x: 4.6793036460876465, y: 0.67525702714920044, z: 0}
+        - {x: 3.44732666015625, y: 0.76984310150146484, z: 0}
+  - name: hallway
+    type: misc/room
+    pose: {x: 1.7301586465157455, y: -0.090977468841267811, zw: 0}
+    parameter:
+      room:
+        - {x: -1.7881417274475098, y: -0.44673973321914673, z: 0}
+        - {x: -1.7538843154907227, y: 0.62638431787490845, z: 0}
+        - {x: 0.26749229431152344, y: 0.52011561393737793, z: 0}
+        - {x: 0.29309701919555664, y: 0.69743633270263672, z: 0}
+        - {x: 1.4313035011291504, y: 0.68069368600845337, z: 0}
+        - {x: 4.6473426818847656, y: 0.61971724033355713, z: 0}
+        - {x: 4.7228527069091797, y: -0.54658740758895874, z: 0}
+        - {x: 4.2099795341491699, y: -0.57380813360214233, z: 0}
+        - {x: 4.2059078216552734, y: -0.98333114385604858, z: 0}
+        - {x: 4.1305289268493652, y: -1.001183032989502, z: 0}
+        - {x: 4.1061139106750488, y: -1.0906286239624023, z: 0}
+        - {x: 3.2022769451141357, y: -1.0682970285415649, z: 0}
+        - {x: 3.1635653972625732, y: -0.98845100402832031, z: 0}
+        - {x: 0.55581426620483398, y: -0.93392616510391235, z: 0}
+        - {x: 0.56955432891845703, y: -0.56873345375061035, z: 0}
+        - {x: 0.28469324111938477, y: -0.54967403411865234, z: 0}
+        - {x: 0.28784608840942383, y: -0.40978625416755676, z: 0}
+        - {x: 0.13236236572265625, y: -0.40897339582443237, z: 0}
+  - name: kitchen
+    type: misc/room
+    pose: {x: 1.8023436777805406, y: 2.0541821285115662, zw: 0}
+    parameter:
+      room:
+        - {x: 3.4663915634155273, y: 3.3095228672027588, z: 0}
+        - {x: 3.4515361785888672, y: 0.74793481826782227, z: 0}
+        - {x: 1.4489939212799072, y: 0.80275177955627441, z: 0}
+        - {x: 0.36621856689453125, y: 0.80967593193054199, z: 0}
+        - {x: 0.13367986679077148, y: 0.85064482688903809, z: 0}
+        - {x: 0.13160181045532227, y: 3.3248100280761719, z: 0}
+additional_models:
+  - type: misc/annotation
+  - type: misc/room
+  - type: misc/seating
+  - type: object/clf/cornflakes
+  - type: object/clf/fanta
+  - type: object/clf/milk
+  - type: object/clf/pringles
+  - type: object/kassel24/pretzels
+  - type: object/nuernberg/kitchen_cleaner
+  - type: object/ycb/apple
+  - type: object/ycb/bowl
+  - type: object/ycb/fork
+  - type: object/ycb/knife
+  - type: object/ycb/lemon
+  - type: object/ycb/mug
+  - type: object/ycb/orange
+  - type: object/ycb/plate
+  - type: object/ycb/spoon
+  - type: object/ycb/sugar_box
+  - type: object/ycb/tomato_soup_can
+  - type: competitions/robomock26/couch
+  - type: competitions/robomock26/couch_table
+  - type: competitions/robomock26/glass_table
+  - type: competitions/robomock26/kitchen_counter
+  - type: competitions/robomock26/kitchen_oven
+  - type: competitions/robomock26/kitchen_refrigerator
+  - type: competitions/robomock26/round_table
+  - type: competitions/robomock26/shelf
+  - type: competitions/robomock26/stool
+  - type: competitions/robomock26/trashbin
+  - type: competitions/robomock26/washingmachine
+  - type: competitions/robomock26/working_table1
+  - type: competitions/robomock26/working_table2
+
+  # Receptionist chair requirements
+  - type: object/ycb/apple
+  - type: object/clf/apple_juice
+  - type: object/ycb/banana
+  - type: object/ycb/bowl
+  - type: object/clf/coke
+  - type: object/clf/cornflakes
+  - type: object/ycb/mug
+  - type: object/clf/fanta
+  - type: object/ycb/fork
+  - type: object/clf/hagelslag
+  - type: object/ycb/knife
+  - type: object/clf/milk
+  - type: object/ycb/mustard_bottle
+  - type: object/ycb/orange
+  - type: object/ycb/peach
+  - type: object/ycb/pear
+  - type: object/ycb/plate
+  - type: object/ycb/plum
+  - type: object/clf/pringles
+  - type: object/clf/spezi
+  - type: object/ycb/spoon
+  - type: object/ycb/strawberry
+  #- type: nomodel/chair

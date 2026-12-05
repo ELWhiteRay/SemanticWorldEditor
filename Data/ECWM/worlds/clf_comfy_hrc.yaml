@@ -1,0 +1,79 @@
+entities:
+  - name: box
+    type: clf/box
+    pose: {x: 0, y: 0, zw: 0}
+    frame_id: side_table/on_top
+
+  - name: side_table
+    type: clf/side_table
+    position: {x: 4.3458237648010254, y: 3.3068900108337402, z: 1.4901161193847656e-08}
+    orientation: {w: 0.99997385651904458, x: 3.7582008884627814e-10, y: -1.7472428765132705e-10, z: -0.0072309251433909953}
+    parameter:
+      category_storage:
+        category: snacks
+        storage: on_top
+
+  - name: ikea_table
+    type: clf/ikea_table
+    position: {x: 1.9061427116394043, y: 3.8624975681304932, z: 3.8370490074157715e-07}
+    orientation: {w: -0.0027014701273469781, x: 5.9422460839875911e-08, y: 1.9241384275414736e-11, z: -0.99999635102291629}
+    parameter:
+      category_storage:
+        category: cutlery
+        storage: on_top
+
+  - name: kitchen_counter
+    type: clf/cupro_kitchen/parts/stl_base
+    position: {x: 2.9041185474395752, y: 0.8102191686630249, z: 0.17207476496696472}
+    orientation: {w: 0, x: 0, y: 0, z: 1}
+    parameter:
+      category_storage:
+        category: drinks
+        storage: counter_top
+
+  - name: coffee_machine
+    type: clf/coffee_machine
+    position: {x: 4.3024673461914062, y: 1.7822827100753784, z: 0}
+    orientation: {w: -0.707, x: 0, y: 0, z: 0.707}
+
+additional_models:
+- type: "object/unknown"
+- type: "object/bordeaux/tomato_soup_can"
+- type: "object/bordeaux/baseball"
+- type: "object/bordeaux/strawberry"
+- type: "object/bordeaux/lemon"
+- type: "object/bordeaux/plum"
+- type: "object/bordeaux/dice"
+- type: "object/bordeaux/tennis_ball"
+- type: "object/bordeaux/mini_soccer_ball"
+- type: "object/bordeaux/rubiks_cube"
+- type: "object/bordeaux/pudding_box"
+- type: "object/bordeaux/master_chef_can"
+- type: "object/bordeaux/apple"
+- type: "object/bordeaux/tuna_fish_can"
+- type: "object/bordeaux/peach"
+- type: "object/bordeaux/fork"
+- type: "object/bordeaux/pear"
+- type: "object/bordeaux/banana"
+- type: "object/bordeaux/orange"
+- type: "object/bordeaux/knife"
+- type: "object/bordeaux/spoon"
+- type: "object/bordeaux/chips_can"
+- type: "object/bordeaux/sugar_box"
+- type: "object/bordeaux/mug"
+- type: "object/bordeaux/bleach_cleanser"
+- type: "object/bordeaux/plate"
+- type: "object/bordeaux/bowl"
+- type: "object/bordeaux/mustard_bottle"
+- type: "object/bordeaux/cracker_box"
+- type: "object/bordeaux/potted_meat_can"
+- type: "object/bordeaux/orange_juice"
+- type: "object/bordeaux/red_wine"
+- type: "object/bordeaux/milk"
+- type: "object/bordeaux/sponge"
+- type: "object/bordeaux/tropical_juice"
+- type: "object/bordeaux/iced_tea"
+- type: "object/bordeaux/cornflakes"
+- type: "object/bordeaux/cola"
+- type: "object/bordeaux/juice_pack"
+

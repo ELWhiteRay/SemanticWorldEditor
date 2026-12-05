@@ -1,0 +1,12 @@
+entities:
+  - name: robot_room
+    type: misc/annotation
+    pose: {x: 3.9265179634094238, y: -7.1403765678405762, zw: -0.025625146925449375}
+  - name: table
+    type: misc/annotation
+    pose: {x: 1.9321026802062988, y: -3.9425780773162842, zw: 2.2491540908813477}
+  - name: kitchen
+    type: misc/annotation
+    pose: {x: -1.7013140916824341, y: -3.4695727825164795, zw: 1.7392072677612307}
+additional_models:
+  - type: misc/annotation

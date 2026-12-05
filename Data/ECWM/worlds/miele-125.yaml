@@ -1,0 +1,125 @@
+entities:
+
+  - name: bin
+    type: clf/trashbin
+    pose: {x: 0, y: 0, zw: 0}
+
+  - name: seat_1
+    type: misc/seating
+    pose: {x: 0, y: 0, zw: 0}
+
+  - name: seat_2
+    type: misc/seating
+    pose: {x: 0, y: 1, zw: 0}
+
+  - name: seat_3
+    type: misc/seating
+    pose: {x: 0, y: 2, zw: 0}
+
+  - name: seat_4
+    type: misc/seating
+    pose: {x: 0, y: 3, zw: 0}
+
+  - name: start
+    type: misc/annotation
+    pose: {x: 2, y: -1, zw: 0}
+
+  - name: introduction
+    type: misc/annotation
+    pose: {x: 2, y: -1, zw: 0}
+
+  - name: crowd_1
+    type: misc/annotation
+    pose: {x: 2, y: 0, zw: 0}
+
+  - name: crowd_2
+    type: misc/annotation
+    pose: {x: 2, y: 1, zw: 0}
+
+  - name: crowd_3
+    type: misc/annotation
+    pose: {x: 2, y: 2, zw: 0}
+ 
+  - name: sideboard
+    type: clf/trophy_sideboard
+    pose: {x: 1, y: 0, zw: 0}
+    parameter:
+      category_storage:
+        category: drinks
+        storage: on_top
+
+  - name: cabinet
+    type: demos/csra/ikea_billy
+    pose: {x: 1, y: 1, zw: 0}
+    parameter:
+      category_storage:
+        category: snacks
+        storage: shelf_2
+
+  - name: trashbin
+    type: clf/trashbin
+    pose: {x: 1, y: 2, zw: 0}
+
+  - name: table
+    type: clf/ikea_table
+    pose: {x: 1, y: 3, zw: 0}
+    parameter:
+      category_storage:
+        category: dishes
+        storage: on_top
+      markers:
+      - id: 10
+        size: 0.14
+        position:
+          pose: {x: 0.0, y: 0.52, z: 0.7502}
+          orientation: {w: 0., x: 0, y: 0, z: 1}
+
+additional_models:
+- type: "object/unknown"
+- type: "object/kassel24/apple"
+- type: "object/kassel24/apple_juice"
+- type: "object/kassel24/banana"
+- type: "object/kassel24/baseball"
+- type: "object/kassel24/bowl"
+- type: "object/kassel24/cheezit"
+- type: "object/kassel24/chocolate_jello"
+- type: "object/kassel24/cleanser"
+- type: "object/kassel24/coffee_grounds"
+- type: "object/kassel24/coke"
+- type: "object/kassel24/corn"
+- type: "object/kassel24/cornflakes"
+- type: "object/kassel24/cup"
+- type: "object/kassel24/dice"
+- type: "object/kassel24/dish_soap"
+- type: "object/kassel24/fanta"
+- type: "object/kassel24/fork"
+- type: "object/kassel24/ice_tea"
+- type: "object/kassel24/ketchup"
+- type: "object/kassel24/knife"
+- type: "object/kassel24/laundry_cleaner"
+- type: "object/kassel24/lemon"
+- type: "object/kassel24/milk"
+- type: "object/kassel24/mustard"
+- type: "object/kassel24/nuts"
+- type: "object/kassel24/orange"
+- type: "object/kassel24/orange_juice"
+- type: "object/kassel24/peach"
+- type: "object/kassel24/peanut_puffs"
+- type: "object/kassel24/pear"
+- type: "object/kassel24/plate"
+- type: "object/kassel24/plum"
+- type: "object/kassel24/pretzels"
+- type: "object/kassel24/pringles"
+- type: "object/kassel24/rubiks_cube"
+- type: "object/kassel24/soccer_ball"
+- type: "object/kassel24/spam"
+- type: "object/kassel24/sponge"
+- type: "object/kassel24/sponge_cloth"
+- type: "object/kassel24/spoon"
+- type: "object/kassel24/strawberry"
+- type: "object/kassel24/strawberry_jello"
+- type: "object/kassel24/sugar"
+- type: "object/kassel24/tennis_ball"
+- type: "object/kassel24/tomato_soup"
+- type: "object/kassel24/tuna"
+

@@ -1,0 +1,130 @@
+entities:
+  
+
+  - name: kitchen_counter
+    type: competitions/robomock26/kitchen_counter
+    position: {x: 2.7837944030761719, y: -1.0017319917678833, z: 2.0116567611694336e-07}
+    orientation: {w: 0.70877965827204858, x: -4.2099754527813282e-08, y: -4.8209089935489985e-10, z: 0.70542993700278722}
+  - name: dining_table
+    type: demos/robotar/glass_table
+    position: {x: 5.56, y: -0.59947508573532104, z: 2.6356428861618042e-07}
+    orientation: {w: 0.0034281498773485069, x: 3.4576963023575634e-10, y: 5.4510174553627538e-10, z: -0.99999412387694486}
+
+  - name: kitchen_oven
+    type: competitions/robomock26/kitchen_oven
+    position: {x: 1.526349663734436, y: -0.2870020866394043, z: 1.7881393432617188e-07}
+    orientation: {w: 0.70672207762513739, x: -4.2308680818546199e-08, y: -7.0554090040114682e-10, z: 0.70749127556260893}
+  - name: kitchen_refrigerator
+    type: competitions/robomock26/kitchen_refrigerator
+    position: {x: 0.24743139743804932, y: -1.1804583072662354, z: 1.7136335372924805e-07}
+    orientation: {w: 0.71013726496035501, x: -4.1642274621599494e-08, y: -4.8257793356624537e-10, z: 0.7040632534897876}
+
+  - name: bowl
+    type: object/ycb/bowl
+    position: {x: -0.14580732655958706, y: -0.03185138258297382, z: 0.036915730587438245}
+    orientation: {w: 0.86441625602636851, x: 0.027486186402596736, y: -0.022278381976074423, z: 0.50153037751558549}
+    frame_id: kitchen_counter/on_top_left
+  - name: mug
+    type: object/ycb/mug
+    position: {x: 0.069962032740592428, y: -0.10119839948086584, z: 0.0533340009071675}
+    orientation: {w: 0.86809646636054461, x: 0.034794863711719082, y: -0.065507767638901607, z: 0.49082234559011917}
+    frame_id: kitchen_counter/on_top_left
+  - name: mustard
+    type: object/ycb/mustard_bottle
+    position: {x: 0, y: -.15, z: 0.065}
+    orientation: {w: 1, x: 0, y: 0, z: 0}
+    frame_id: kitchen_refrigerator/on_top
+
+
+  - name: living_room
+    type: misc/room
+    pose: {x: 5.981890081184809, y: -1.7309521555806264, zw: 0}
+    parameter:
+      room:
+        - {x: 3.1214258670806885, y: -0.068158268928527832, z: 0}
+        - {x: 3.1482281684875488, y: -2.2659571170806885, z: 0}
+        - {x: 4.4258108139038086, y: -2.2659571170806885, z: 0}
+        - {x: 4.5151519775390625, y: -3.5971441268920898, z: 0}
+        - {x: 8.4015045166015625, y: -3.6150124073028564, z: 0}
+        - {x: 8.4372406005859375, y: -0.12176311016082764, z: 0}
+  - name: kitchen
+    type: misc/room
+    pose: {x: 1.5731623001820698, y: -1.2702791843452856, zw: 0}
+    parameter:
+      room:
+        - {x: 2.9963479042053223, y: -2.4357056617736816, z: 0}
+        - {x: 0.15529012680053711, y: -2.4267714023590088, z: 0}
+        - {x: 0.18209266662597656, y: -0.10389482975006104, z: 0}
+        - {x: 2.9516770839691162, y: -0.094960689544677734, z: 0}
+  - name: arena
+    type: misc/room
+    pose: {x: 4.206575207217119, y: -1.9637373205408128, zw: 0}
+    parameter:
+      room:
+        - {x: 0.03021240234375, y: -4.0795879364013672, z: 0}
+        - {x: 0.03914642333984375, y: -0.014553427696228027, z: 0}
+        - {x: 8.642725944519043, y: -0.068158268928527832, z: 0}
+        - {x: 8.5444507598876953, y: -3.7936954498291016, z: 0}
+        - {x: 3.8004207611083984, y: -3.6150124073028564, z: 0}
+        - {x: 3.8004207611083984, y: -4.1331925392150879, z: 0}
+
+  - name: wall_3
+    type: walls/csra/wall_3
+    pose: {x: 2.9809396266937256, y: -0.33620479702949524, zw: -3.1415926535897931}
+  - name: wall_1
+    type: walls/csra/wall_1
+    pose: {x: 5.7772703170776367, y: 0.080146186053752899, zw: 1.5782035679609925}
+  - name: wall_2
+    type: walls/csra/wall_2
+    pose: {x: 8.617314338684082, y: -1.8257712125778198, zw: 0}
+    
+additional_models:
+  - type: misc/annotation
+  - type: object/ycb/banana
+  - type: object/ycb/bleach_cleanser
+  - type: object/ycb/bowl
+  - type: object/ycb/cracker_box
+  - type: object/ycb/extra_large_clamp
+  - type: object/ycb/foam_brick
+  - type: object/ycb/gelatin_box
+  - type: object/ycb/large_clamp
+  - type: object/ycb/large_marker
+  - type: object/ycb/master_chef_can
+  - type: object/ycb/mug
+  - type: object/ycb/mustard_bottle
+  - type: object/ycb/pitcher_base
+  - type: object/ycb/potted_meat_can
+  - type: object/ycb/power_drill
+  - type: object/ycb/pudding_box
+  - type: object/ycb/scissors
+  - type: object/ycb/sugar_box
+  - type: object/ycb/tomato_soup_can
+  - type: object/ycb/tuna_fish_can
+  - type: object/ycb/wood_block
+
+# yolo26 defaults
+  - type: object/ycb/apple
+  - type: object/clf/apple_juice
+  - type: object/clf/hagelslag
+  - type: object/ycb/knife
+  - type: object/ycb/lemon
+  - type: object/clf/milk
+  - type: object/ycb/orange
+  - type: object/ycb/peach
+  - type: object/ycb/pear
+  - type: object/ycb/plate
+  - type: object/ycb/plum
+  - type: object/clf/pringles
+  - type: object/clf/soap
+  - type: object/clf/spezi
+  - type: object/ycb/sponge
+  - type: object/ycb/spoon
+  - type: object/ycb/strawberry
+  - type: object/clf/washcloth
+  - type: object/clf/block_soap
+  - type: object/clf/coke
+  - type: object/clf/cornflakes
+  - type: object/clf/dish_soap
+  - type: object/clf/fanta
+  - type: object/ycb/fork
+

@@ -1,0 +1,21 @@
+entities:
+  - id: hettich_drawer_drawer
+    type: clf/hettich_drawer/parts/drawer
+    pose: {x: 0, y: 0, zw: 0}
+    frame_id: hettich_drawer
+    parameter:
+      link:
+        joint: 1
+        max: 0.0
+        min: -0.46
+  - id: hettich_drawer
+    type: clf/hettich_drawer/parts/body
+    position: {x: 4.0515732765197754, y: 0.025782734155654907, z: 2.6822090148925781e-07}
+    orientation: {w: -0.70122135619632542, x: -4.2507274711260487e-08, y: -5.1810598169123851e-11, z: 0.7129436230265227}
+  - name: coffee_machine
+    type: clf/coffee_machine
+    position: {x: 4.0961384773254395, y: -0.57234030961990356, z: 1.601874828338623e-07}
+    orientation: {w: 0.70832687690378526, x: 1.6348411530520224e-10, y: -4.0675015481651173e-11, z: -0.70588457658156112}
+additional_models:
+  - type: clf/hettich_drawer/parts/body
+  - type: clf/hettich_drawer/parts/drawer

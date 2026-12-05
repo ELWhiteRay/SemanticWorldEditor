@@ -1,0 +1,54 @@
+entities:
+  - name: side_table_bedRoom
+    type: competitions/german_open2025/side_table
+    position: {x: -2.9693593978881836, y: 4.2280197143554688, z: 2.6077032089233398e-08}
+    orientation: {w: -0.99999723428255161, x: 1.1902978939960274e-07, y: -5.3015823351968821e-08, z: -0.002351898643779412}
+  - name: bed_side_cabinet
+    type: competitions/german_open2025/bedside_cabinet
+    position: {x: -1.9886792898178101, y: 4.0159792900085449, z: 1.4901161193847656e-08}
+    orientation: {w: 0.99999998992558281, x: 3.0732550416885182e-08, y: -2.8905476831769919e-08, z: 0.0001419465829054992}
+  - name: bed
+    type: competitions/german_open2025/bed
+    # -> default to open door
+    position: {x: 3, y: 4.0159792900085449, z: 1.4901161193847656e-08}
+  - name: side_table_livingRoom
+    type: competitions/german_open2025/side_table
+    position: {x: -2.9693593978881836, y: 4.2280197143554688, z: 2.6077032089233398e-08}
+    orientation: {w: -0.99999723428255161, x: 1.1902978939960274e-07, y: -5.3015823351968821e-08, z: -0.002351898643779412}
+  - name: yellow_chair_livingRoom
+    type: competitions/german_open2025/yellow_chair
+    position: {x: -3, y: -5, z: 2.6077032089233398e-08}
+    orientation: {w: -0.99999723428255161, x: 1.1902978939960274e-07, y: -5.3015823351968821e-08, z: -0.002351898643779412}
+  - name: coat_hanger_livingRoom
+    type: competitions/german_open2025/coat_hanger
+    position: {x: -4, y: -5, z: 2.6077032089233398e-08}
+  - name: tv_stand_livingRoom
+    type: competitions/german_open2025/tv_stand
+    position: {x: -4, y: -3, z: 2.6077032089233398e-08}
+  - name: plant_livingRoom
+    type: competitions/german_open2025/plant
+    position: {x: -4, y: -5, z: 2.6077032089233398e-08}
+  - name: grey_chair_diningRoom
+    type: competitions/german_open2025/grey_chair
+    position: {x: -7, y: -5, z: 2.6077032089233398e-08}
+  - name: black_chair_diningRoom
+    type: competitions/german_open2025/black_chair
+    position: {x: -4, y: -7, z: 2.6077032089233398e-08}
+  - name: dining_table_diningRoom
+    type: competitions/german_open2025/dining_table
+    position: {x: -7, y: -7, z: 2.6077032089233398e-08}
+  - name: kitchen_counter
+    type: competitions/german_open2025/kitchen_counter
+    position: {x: -4, y: -9, z: 2.6077032089233398e-08}
+  - name: cube_counter
+    type: competitions/german_open2025/cube_counter
+    position: {x: -4, y: -11, z: 2.6077032089233398e-08}
+  - name: shelf_livingRoom
+    type: competitions/german_open2025/livingRoom_shelf
+    position: {x: -4, y: -11, z: 2.6077032089233398e-08}
+  - name: entrance_door
+    type: competitions/german_open2025/entrance_door
+    position: {x: -4, y: 3, z: 2.6077032089233398e-08}
+  - name: office_table
+    type: competitions/german_open2025/office_table
+    position: {x: -4, y: 3, z: 2.6077032089233398e-08}
