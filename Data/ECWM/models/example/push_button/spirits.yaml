@@ -1,0 +1,19 @@
+spirits:
+  - name: in_front
+    pose: {x: -0.1, y: -1.2, z: 0}
+    cam_height: 1.4
+    size: 6
+    resolution: 0.04
+    circular: True
+    frame_id_suffix: "/cup"
+
+generator:
+  generate_interactions: true
+  config:
+    padding: 0.3
+    max_grasp_dist: 1.2
+  storage_generators:
+    - view
+    - grasp
+  model_generators:
+    - lookat

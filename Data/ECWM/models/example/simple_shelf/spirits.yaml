@@ -1,0 +1,5 @@
+generator:
+  storage_generators:
+    - view
+    - view_camera
+    - grasp

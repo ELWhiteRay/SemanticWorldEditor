@@ -1,0 +1,13 @@
+spirits:
+  - name: example_area
+    pose: {x: 1, y: 0, z: 0} # center position of spirit (all relative to entity)
+    resolution: 0.1 # default, side length of each cell in m 
+    size: 10 # in cells, total area is { size*size * resolution (0.1 default) meter² } = 0.5m x 0.5m
+    circular: true 
+    view_offset: {x: 0, y: 0, z: 1.3} # we can set a gaze target, default is 0,0,0 (relative, so == entity position)
+
+generator:
+  storage_generators:
+    - view
+    - view_camera
+    - grasp

@@ -1,0 +1,38 @@
+spirits:
+  - name: left_head
+    pose: {x: 0, y: 1.05, z: 0} # center position of spirit (all relative to entity)
+    cam_height: 1.3 # height the camera should be placed at
+    size: 5 # in cells, total area is { size*size * resolution (0.1 default) meter² } = 0.5m x 0.5m
+    resolution: 0.1 # default, side length of each cell in m 
+    circular: true # do cost scaling by distance from pose, normally all cells are costed the same, circulat mode lets the robot to prefer the center
+    view_offset: {x: 0, y: 0, z: 1.3} # we can set a gaze target, default is 0,0,0 (relative, so == entity position)
+
+  - name: back_side
+    pose: {x: 1, y: 0, z: 0}
+    cam_height: 1.3
+
+  - name: front_side
+    pose: {x: -1, y: 0, z: 0}
+    frame_id_suffix: "/on_top" # frame for the gaze target is entityname+frame_id_suffix: with this robot looks at the storage
+    cam_height: 1.3
+
+  - name: right_head
+    storage: on_top # We can also assign the spirit to a storage this also sets the frame_suffix 
+    pose: {x: 0, y: -1.05, z: 0}
+    cam_height: 1.3
+
+  - name: custom
+    storage: on_top
+    pose: {x: 0, y: -1.05, z: 0}
+    cam_height: 1.3
+
+  # custom should be the default name for a storage spirit
+  # - name: custom
+  #   storage: on_top2
+  #   pose: {x: 0, y: -1.05, z: 0}
+  #   cam_height: 1.3
+
+generator:
+  storage_generators:
+    - view
+    - view_camera

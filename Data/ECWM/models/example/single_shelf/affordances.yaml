@@ -1,0 +1,6 @@
+storages:
+- name: shelf
+  link_position: bottom 
+  box: 
+      pose: {x: 0.01, y: 0, z: 0.776}
+      size: {x: 0.25, y: 0.75, z: 0.20}

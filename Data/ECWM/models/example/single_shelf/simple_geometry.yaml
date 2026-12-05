@@ -1,0 +1,22 @@
+model_spec: 1
+primitives:
+-   box:
+        # Left side
+        pose: {x: 0, y: -0.39, z: 1.01}
+        size: {x: 0.28, y: 0.02, z: 2.02}
+-   box:
+        # Right side
+        pose: {x: 0, y: 0.39, z: 1.01}
+        size: {x: 0.28, y: 0.02, z: 2.02}
+-   box:
+        # Back side
+        pose: {x: -0.13, y: 0, z: 1.01}
+        size: {x: 0.02, y: 0.8, z: 2.02}
+-   box:
+        # Top
+        pose: {x: 0.01, y: 0, z: 2.01}
+        size: {x: 0.26, y: 0.76, z: 0.02}
+-   box:
+        # a Shelf
+        pose: {x: 0.01, y: 0, z: 0.775}
+        size: {x: 0.26, y: 0.76, z: 0.02}

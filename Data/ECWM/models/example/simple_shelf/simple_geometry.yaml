@@ -1,0 +1,108 @@
+model_spec: 1
+primitives:
+-   box:
+        # Left side
+        pose:
+            x: 0
+            y: -0.39
+            z: 1.01
+        size:
+            x: 0.28
+            y: 0.02
+            z: 2.02
+-   box:
+        # Right side
+        pose:
+            x: 0
+            y: 0.39
+            z: 1.01
+        size:
+            x: 0.28
+            y: 0.02
+            z: 2.02
+-   box:
+        # Back side
+        pose:
+            x: -0.13
+            y: 0
+            z: 1.01
+        size:
+            x: 0.02
+            y: 0.8
+            z: 2.02
+-   box:
+        # Top
+        pose:
+            x: 0.01
+            y: 0
+            z: 2.01
+        size:
+            x: 0.26
+            y: 0.76
+            z: 0.02
+-   box:
+        # Shelf 1
+        pose:
+            x: 0.01
+            y: 0
+            z: 0.105
+        size:
+            x: 0.26
+            y: 0.76
+            z: 0.02
+        affordance: "shelf_1"
+-   box:
+        # Shelf 2
+        pose:
+            x: 0.01
+            y: 0
+            z: 0.425
+        size:
+            x: 0.26
+            y: 0.76
+            z: 0.02
+        affordance: "shelf_2"
+-   box:
+        # Shelf 3
+        pose:
+            x: 0.01
+            y: 0
+            z: 0.775
+        size:
+            x: 0.26
+            y: 0.76
+            z: 0.02
+        affordance: "shelf_3"
+-   box:
+        # Shelf 4
+        pose:
+            x: 0.01
+            y: 0
+            z: 1.065
+        size:
+            x: 0.26
+            y: 0.76
+            z: 0.02
+        affordance: "shelf_4"
+-   box:
+        # Shelf 5
+        pose:
+            x: 0.01
+            y: 0
+            z: 1.42
+        size:
+            x: 0.26
+            y: 0.76
+            z: 0.02
+        affordance: "shelf_5"
+-   box:
+        # Shelf 6
+        pose:
+            x: 0.01
+            y: 0
+            z: 1.805
+        size:
+            x: 0.26
+            y: 0.76
+            z: 0.02
+        affordance: "shelf_6"

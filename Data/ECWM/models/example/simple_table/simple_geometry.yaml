@@ -1,0 +1,18 @@
+model_spec: 1
+primitives:
+  - box:
+        # surface
+        pose: {x: 0, y: 0, z: 0.7415}
+        size: {x: 0.80, y: 1.20, z: 0.017}
+  - box:
+        pose: {x: -0.38, y: -0.58, z: 0.366}
+        size: {x: 0.04, y: 0.04, z: 0.732}
+  - box:
+        pose: {x: 0.38, y: -0.58, z: 0.366}
+        size: {x: 0.04, y: 0.04, z: 0.732}
+  - box:
+        pose: {x: -0.38, y: 0.58, z: 0.366}
+        size: {x: 0.04, y: 0.04, z: 0.732}
+  - box:
+        pose: {x: 0.38, y: 0.58, z: 0.366}
+        size: {x: 0.04, y: 0.04, z: 0.732}
