@@ -104,7 +104,7 @@ namespace {
             return;
         }
 
-        UE_LOG(LogTemp, Warning, TEXT("sim_table was not found."));
+        UE_LOG(LogTemp, Warning, TEXT("sim_table was not found"));
     }
 }
 
