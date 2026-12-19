@@ -7,22 +7,23 @@
 #include "SemanticWorldScene.generated.h"
 
 UCLASS()
-class SEMANTICWORLDEDITOR_API ASemanticWorldScene : public AActor
-{
+class SEMANTICWORLDEDITOR_API ASemanticWorldScene : public AActor {
 	GENERATED_BODY()
-	
-public:	
+
+  public:
 	// Sets default values for this actor's properties
 	ASemanticWorldScene();
 	UFUNCTION(BlueprintCallable, Category = "ECWM")
 	void OpenWorld();
 
-protected:
-	// Called when the game starts or when spawned
-	virtual void BeginPlay() override;
-
-public:	
 	// Called every frame
 	virtual void Tick(float DeltaTime) override;
 
+  private:
+	UPROPERTY()
+	TObjectPtr<AActor> Table;
+
+  protected:
+	// Called when the game starts or when spawned
+	virtual void BeginPlay() override;
 };
