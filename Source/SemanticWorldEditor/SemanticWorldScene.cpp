@@ -1,6 +1,7 @@
 // Fill out your copyright notice in the Description page of Project Settings.
 
 #include "SemanticWorldScene.h"
+#include "MapCalibrationConstants.h"
 #include "Misc/Paths.h"
 #include "Misc/FileHelper.h"
 #include "Components/SceneComponent.h"
@@ -18,10 +19,9 @@ ASemanticWorldScene::ASemanticWorldScene() {
 }
 
 // Called when the game starts or when spawned
-void ASemanticWorldScene::BeginPlay() { Super::BeginPlay(); }
 
 // Called every frame
-void ASemanticWorldScene::Tick(float DeltaTime) { Super::Tick(DeltaTime); }
+
 namespace {
 bool LoadYamlFile(const FString& Path, YAML::Node& OutDocument) {
 	FString Text;
@@ -86,9 +86,9 @@ AActor* LoadModelGeometry(UWorld* World,
 			const YAML::Node Pose = Box["pose"];
 			const YAML::Node Size = Box["size"];
 
-			const FVector LocalPosition(Pose["x"].as<double>(0.0) * 100.0,
-										Pose["y"].as<double>(0.0) * 100.0,
-										Pose["z"].as<double>(0.0) * 100.0);
+			const FVector LocalPosition(Pose["x"].as<double>(0.0) * MapUnits::CentimetersPerMeter,
+										Pose["y"].as<double>(0.0) * MapUnits::CentimetersPerMeter,
+										Pose["z"].as<double>(0.0) * MapUnits::CentimetersPerMeter);
 
 			const FVector BoxScale(Size["x"].as<double>(), Size["y"].as<double>(), Size["z"].as<double>());
 
@@ -155,7 +155,7 @@ AActor* LoadExampleWorld(UWorld* UnrealWorld, const FString& DataDirectory) {
 		return LoadModelGeometry(UnrealWorld,
 								 DataDirectory,
 								 ModelType,
-								 FVector(PositionX * 100.0, PositionY * 100.0, 0.0),
+								 FVector(PositionX * MapUnits::CentimetersPerMeter, PositionY * MapUnits::CentimetersPerMeter, 0.0),
 								 FRotator(0.0, FMath::RadiansToDegrees(Yaw), 0.0));
 	}
 
