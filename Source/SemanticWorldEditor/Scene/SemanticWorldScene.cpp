@@ -1,7 +1,7 @@
 // Fill out your copyright notice in the Description page of Project Settings.
 
 #include "SemanticWorldScene.h"
-#include "MapCalibrationConstants.h"
+#include "Calibration/MapCalibrationConstants.h"
 #include "Misc/Paths.h"
 #include "Misc/FileHelper.h"
 #include "Components/SceneComponent.h"

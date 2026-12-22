@@ -55,15 +55,6 @@ inline constexpr int32 SecondByteShift = 2 * BitsPerByte;
 inline constexpr int32 MaxSidePixels = 4096;
 }
 
-namespace WorldStorage {
-inline constexpr int32 MinNameLength = 1;
-inline constexpr int32 MaxNameLength = 48;
-inline constexpr int32 DimensionPrecision = 12;
-inline constexpr int32 FormatVersion = 1;
-inline constexpr TCHAR FolderPrefix[] = TEXT("W_");
-inline constexpr int32 PrefixLength = UE_ARRAY_COUNT(FolderPrefix) - 1;
-}
-
 namespace WorldMenuMode {
 inline constexpr int32 WorldList = 0;
 inline constexpr int32 Calibration = 1;

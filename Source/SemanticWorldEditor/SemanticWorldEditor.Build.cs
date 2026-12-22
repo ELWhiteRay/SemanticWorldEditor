@@ -10,6 +10,7 @@ public class SemanticWorldEditor : ModuleRules
         PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 
         bEnableExceptions = true;
+        PrivateIncludePaths.Add(ModuleDirectory);
 
         string YamlDirectory = @"D:\Users\Diplome_Unreal\vcpkg\installed\x64-windows-static-md";
         PrivateIncludePaths.Add(Path.Combine(YamlDirectory, "include"));
