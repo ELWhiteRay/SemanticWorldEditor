@@ -143,7 +143,7 @@ FReply UMapCalibrationPreview::NativeOnMouseButtonDown(const FGeometry& Geometry
 	for (int32 i = 0; i < CalibrationLayout::OriginCount; ++i) {
 		if ((MousePos - PreviewRect.Point(i)).Size() <= CalibrationLayout::OriginHitRadius) {
 			Draft.OriginIndex = i;
-			Draft.XAxisDirection = Draft.YAxisDirection = INDEX_NONE; // reset both axes
+			Draft.XAxisDirection = Draft.YAxisDirection = INDEX_NONE;
 			Changed.ExecuteIfBound();
 			return FReply::Handled();
 		}

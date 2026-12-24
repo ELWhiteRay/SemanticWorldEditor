@@ -19,4 +19,7 @@ FString Folder(const FString& Name);
 UTexture2D* DecodePng(const TArray<uint8>& Bytes);
 bool Save(const FString& WorldName, const FMapCalibration& Calibration, const TArray<uint8>& PNG, bool bEditingWorld);
 bool LoadWorldMap(const FString& RequestedWorldName, FMapCalibration& Data, UTexture2D*& Image);
+bool Recover(const FString& Directory);
+bool Restore(const FString& Folder);
+bool SavePair(const FString& Folder, const FString& Entities, const FString& World);
 }

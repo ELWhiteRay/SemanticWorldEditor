@@ -34,6 +34,9 @@ class SEMANTICWORLDEDITOR_API UWorldEditorMenu : public UUserWidget {
 	UPROPERTY(EditDefaultsOnly, Category = "Map Calibration")
 	bool bShowCalibrationGuides = false;
 
+	UFUNCTION(BlueprintImplementableEvent)
+	void EditorVisibilityChanged(bool bInScene);
+
   protected:
 	virtual void NativeOnInitialized() override;
 

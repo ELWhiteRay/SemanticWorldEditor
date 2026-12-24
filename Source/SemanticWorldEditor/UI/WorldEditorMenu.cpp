@@ -36,6 +36,7 @@ void UWorldEditorMenu::NativeOnInitialized() {
 }
 
 void UWorldEditorMenu::SetMenuMode(int32 MenuMode) {
+	EditorVisibilityChanged(MenuMode == WorldMenuMode::Scene);
 	MainPanel->SetVisibility(MenuMode == WorldMenuMode::WorldList ? ESlateVisibility::Visible
 																  : ESlateVisibility::Collapsed);
 	SetupPanel->SetVisibility(MenuMode == WorldMenuMode::Calibration ? ESlateVisibility::Visible
@@ -60,6 +61,7 @@ void UWorldEditorMenu::OpenWorldMenu() {
 	for (const FString& Dir : WorldDirs) {
 		const FString Key = Dir.Mid(WorldStorage::PrefixLength);
 		if (WorldStorage::IsValidWorldName(Key) &&
+			WorldStorage::Recover(WorldStorage::Folder(Key)) && // check if recover possible before show
 			FPaths::FileExists(WorldStorage::Folder(Key) / TEXT("world.yaml")))
 			MapComboBox->AddOption(Key);
 	}

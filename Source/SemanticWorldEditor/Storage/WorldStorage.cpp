@@ -102,9 +102,60 @@ bool Save(const FString& WorldName, const FMapCalibration& Calibration, const TA
 	return FileManager.Move(*File, *Temp, bEditingWorld);
 }
 
+constexpr auto Encoding = FFileHelper::EEncodingOptions::ForceUTF8WithoutBOM; // Yaml utf8 without BOM
+
+bool WriteChecked(const FString& Path, const FString& Value) {
+	FString Check;
+	return FFileHelper::SaveStringToFile(Value, *Path, Encoding) && FFileHelper::LoadFileToString(Check, *Path) &&
+		   Check == Value;
+}
+
+bool Restore(const FString& Folder) {
+	IFileManager& Files = IFileManager::Get();
+	const FString Marker = Folder / TEXT("rollback.flag");
+
+	if (!Files.FileExists(*Marker)) return true;
+
+	for (const TCHAR* Filename : {TEXT("entities.yaml"), TEXT("world.yaml")}) {
+		const FString Path = Folder / Filename;
+		FString Original;
+
+		if (!FFileHelper::LoadFileToString(Original, *(Path + TEXT(".backup"))) || !WriteChecked(Path, Original))
+			return false;
+	}
+	return Files.Delete(*Marker, true);
+}
+
+bool SavePair(const FString& Folder, const FString& Entities, const FString& World) {
+	IFileManager& Files = IFileManager::Get();
+
+	if (!Restore(Folder)) return false;
+	const FString Marker = Folder / TEXT("rollback.flag");
+	const FString Layout = Folder / TEXT("entities.yaml");
+	const FString Map = Folder / TEXT("world.yaml");
+
+	for (const FString& Path : {Layout, Map}) {
+		FString Previous;
+		if (!FFileHelper::LoadFileToString(Previous, *Path) || !WriteChecked(Path + TEXT(".backup"), Previous))
+			return false;
+		const FString& Content = Path == Layout ? Entities : World;
+		if (!WriteChecked(Path + TEXT(".pending"), Content)) return false;
+	}
+	if (!WriteChecked(Marker, TEXT("rollback"))) return false;
+	if (Files.Move(*Layout, *(Layout + TEXT(".pending")), true) && Files.Move(*Map, *(Map + TEXT(".pending")), true) &&
+		Files.Delete(*Marker, true))
+		return true;
+	Restore(Folder);
+	return false;
+}
+
+bool Recover(const FString& Folder) { return WorldStorage::Restore(Folder); }
+
 bool LoadWorldMap(const FString& RequestedWorldName, FMapCalibration& Data, UTexture2D*& Image) {
 	if (!IsValidWorldName(RequestedWorldName)) return false;
 	const FString Dir = Folder(RequestedWorldName);
+	if (!WorldStorage::Recover(Dir)) return false;
+
 	FString Text;
 	TArray<uint8> Bytes;
 
